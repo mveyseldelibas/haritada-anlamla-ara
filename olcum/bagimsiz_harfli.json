@@ -1,0 +1,1860 @@
+{
+ "var": [
+  {
+   "q": "çocuğumu yazdıracağım okul",
+   "katman": [
+    "okul"
+   ]
+  },
+  {
+   "q": "bebek bakımı yapan yer, kreş",
+   "katman": [
+    "anaokulu"
+   ]
+  },
+  {
+   "q": "fakülte ve kampüs",
+   "katman": [
+    "universite"
+   ]
+  },
+  {
+   "q": "acil servis lazım",
+   "katman": [
+    "hastane"
+   ]
+  },
+  {
+   "q": "aile hekimime gitmem lazım",
+   "katman": [
+    "saglik_merkezi"
+   ]
+  },
+  {
+   "q": "nöbetçi eczane bakıyorum",
+   "katman": [
+    "eczane"
+   ]
+  },
+  {
+   "q": "dişim ağrıyor",
+   "katman": [
+    "dis_hekimi"
+   ]
+  },
+  {
+   "q": "kedimi aşılatmam gerek",
+   "katman": [
+    "veteriner"
+   ]
+  },
+  {
+   "q": "deprem olursa nereye kaçmalıyız",
+   "katman": [
+    "toplanma"
+   ]
+  },
+  {
+   "q": "yangın ihbarı vereceğim",
+   "katman": [
+    "itfaiye"
+   ]
+  },
+  {
+   "q": "hırsızlık bildirmem lazım",
+   "katman": [
+    "polis"
+   ]
+  },
+  {
+   "q": "kaymakamlık ve valilik",
+   "katman": [
+    "belediye"
+   ]
+  },
+  {
+   "q": "dava dosyası için mahkeme",
+   "katman": [
+    "adliye"
+   ]
+  },
+  {
+   "q": "araç satışı için noter",
+   "katman": [
+    "noter"
+   ]
+  },
+  {
+   "q": "kargo göndereceğim ptt",
+   "katman": [
+    "postane"
+   ]
+  },
+  {
+   "q": "hesap açtırmaya gideceğim",
+   "katman": [
+    "banka"
+   ]
+  },
+  {
+   "q": "para çekmem lazım",
+   "katman": [
+    "atm"
+   ]
+  },
+  {
+   "q": "kitap ödünç almak istiyorum",
+   "katman": [
+    "kutuphane"
+   ]
+  },
+  {
+   "q": "tabloları görebileceğim yer",
+   "katman": [
+    "muze"
+   ]
+  },
+  {
+   "q": "eski kale ve surlar",
+   "katman": [
+    "tarihi"
+   ]
+  },
+  {
+   "q": "film izlemeye gidelim",
+   "katman": [
+    "sinema_tiyatro"
+   ]
+  },
+  {
+   "q": "konser ve sergi salonu",
+   "katman": [
+    "kultur"
+   ]
+  },
+  {
+   "q": "nisan yapacağız salon lazım",
+   "katman": [
+    "dugun"
+   ]
+  },
+  {
+   "q": "namaz kılacağım",
+   "katman": [
+    "cami"
+   ]
+  },
+  {
+   "q": "kabristan",
+   "katman": [
+    "mezarlik"
+   ]
+  },
+  {
+   "q": "yürüyüş yapmak için yeşil alan",
+   "katman": [
+    "park"
+   ]
+  },
+  {
+   "q": "çocuklar salıncakta oynasın",
+   "katman": [
+    "oyun"
+   ]
+  },
+  {
+   "q": "futbol sahası",
+   "katman": [
+    "spor"
+   ]
+  },
+  {
+   "q": "mangal yakabileceğim yer",
+   "katman": [
+    "piknik"
+   ]
+  },
+  {
+   "q": "çadır kurabileceğim yer",
+   "katman": [
+    "kamp"
+   ]
+  },
+  {
+   "q": "manzarası güzel tepe",
+   "katman": [
+    "manzara"
+   ]
+  },
+  {
+   "q": "denize gireceğiz",
+   "katman": [
+    "plaj"
+   ]
+  },
+  {
+   "q": "tatil için konaklama",
+   "katman": [
+    "otel"
+   ]
+  },
+  {
+   "q": "akşam yemeği nerede yenir",
+   "katman": [
+    "restoran"
+   ]
+  },
+  {
+   "q": "kahve içmek istiyorum",
+   "katman": [
+    "kafe"
+   ]
+  },
+  {
+   "q": "sıcak ekmek",
+   "katman": [
+    "firin"
+   ]
+  },
+  {
+   "q": "süt yumurta alacağım",
+   "katman": [
+    "market"
+   ]
+  },
+  {
+   "q": "büyük alışveriş yapalım",
+   "katman": [
+    "avm"
+   ]
+  },
+  {
+   "q": "sebze meyve ucuz alabileceğim yer",
+   "katman": [
+    "pazar"
+   ]
+  },
+  {
+   "q": "saç kestirmek istiyorum",
+   "katman": [
+    "kuafor"
+   ]
+  },
+  {
+   "q": "arabam bozuldu tamirci",
+   "katman": [
+    "oto_servis"
+   ]
+  },
+  {
+   "q": "su içecek yer",
+   "katman": [
+    "cesme"
+   ]
+  },
+  {
+   "q": "tuvalete gitmem lazım",
+   "katman": [
+    "tuvalet"
+   ]
+  },
+  {
+   "q": "plastik ve cam atık kutusu",
+   "katman": [
+    "geri_donusum"
+   ]
+  },
+  {
+   "q": "çöp atmak için kutu",
+   "katman": [
+    "cop"
+   ]
+  },
+  {
+   "q": "arabamı nereye bırakayım",
+   "katman": [
+    "otopark"
+   ]
+  },
+  {
+   "q": "benzin bitti",
+   "katman": [
+    "akaryakit"
+   ]
+  },
+  {
+   "q": "elektrikli arabamı şarj etmek istiyorum",
+   "katman": [
+    "sarj"
+   ]
+  },
+  {
+   "q": "otobüs nereden biner",
+   "katman": [
+    "otobus_duragi"
+   ]
+  },
+  {
+   "q": "şehirlerarası otobüs bileti",
+   "katman": [
+    "otogar"
+   ]
+  },
+  {
+   "q": "gar",
+   "katman": [
+    "tren_istasyonu"
+   ]
+  },
+  {
+   "q": "tren rayları",
+   "katman": [
+    "demiryolu"
+   ]
+  },
+  {
+   "q": "taksiye ihtiyacım var",
+   "katman": [
+    "taksi"
+   ]
+  },
+  {
+   "q": "bisikletle gidebileceğim güvenli yol",
+   "katman": [
+    "bisiklet_yolu"
+   ]
+  },
+  {
+   "q": "yürüyüş yolu ve yaya kaldırımı",
+   "katman": [
+    "yaya_yolu"
+   ]
+  },
+  {
+   "q": "karşıya geçmek için çizgili yol",
+   "katman": [
+    "yaya_gecidi"
+   ]
+  },
+  {
+   "q": "kırmızı ışık",
+   "katman": [
+    "trafik_isigi"
+   ]
+  },
+  {
+   "q": "büyük cadde ve anayol",
+   "katman": [
+    "otoyol"
+   ]
+  },
+  {
+   "q": "köprü",
+   "katman": [
+    "kopru"
+   ]
+  },
+  {
+   "q": "dağ altından geçen yol",
+   "katman": [
+    "tunel"
+   ]
+  },
+  {
+   "q": "nehir",
+   "katman": [
+    "akarsu"
+   ]
+  },
+  {
+   "q": "balık tutacağım gölet",
+   "katman": [
+    "gol"
+   ]
+  },
+  {
+   "q": "kuş gözlemi yapılacak bataklıklar",
+   "katman": [
+    "sulak"
+   ]
+  },
+  {
+   "q": "düşen su",
+   "katman": [
+    "selale"
+   ]
+  },
+  {
+   "q": "ağaç çok olan orman",
+   "katman": [
+    "orman"
+   ]
+  },
+  {
+   "q": "ekili tarlalar",
+   "katman": [
+    "tarim"
+   ]
+  },
+  {
+   "q": "fabrikalar bölgesi",
+   "katman": [
+    "sanayi"
+   ]
+  },
+  {
+   "q": "evlerin olduğu mahalle dokusu",
+   "katman": [
+    "konut"
+   ]
+  },
+  {
+   "q": "taş ocağı",
+   "katman": [
+    "maden"
+   ]
+  },
+  {
+   "q": "elektrik direkleri 154 kv",
+   "katman": [
+    "enerji_hatti"
+   ]
+  },
+  {
+   "q": "trafo",
+   "katman": [
+    "trafo"
+   ]
+  },
+  {
+   "q": "su deposu",
+   "katman": [
+    "su_deposu"
+   ]
+  },
+  {
+   "q": "uçak bilet havalimanı",
+   "katman": [
+    "havalimani"
+   ]
+  },
+  {
+   "q": "feribot iskelesi",
+   "katman": [
+    "iskele"
+   ]
+  },
+  {
+   "q": "tramvaya nerden binerim",
+   "katman": [
+    "metro"
+   ]
+  },
+  {
+   "q": "kablolu araç ile dağa çıkmak",
+   "katman": [
+    "teleferik"
+   ]
+  },
+  {
+   "q": "kaplıca",
+   "katman": [
+    "kaplica"
+   ]
+  },
+  {
+   "q": "mağara gezisi",
+   "katman": [
+    "magara"
+   ]
+  },
+  {
+   "q": "golf oynamak",
+   "katman": [
+    "golf"
+   ]
+  },
+  {
+   "q": "rüzgar gülü",
+   "katman": [
+    "ruzgar"
+   ]
+  },
+  {
+   "q": "güneş panelleri tarlası",
+   "katman": [
+    "gunes"
+   ]
+  },
+  {
+   "q": "telefon çekmiyor anten kulesi",
+   "katman": [
+    "baz"
+   ]
+  },
+  {
+   "q": "yangın vanası",
+   "katman": [
+    "hidrant"
+   ]
+  },
+  {
+   "q": "sokak lambası",
+   "katman": [
+    "sokak_lambasi"
+   ]
+  },
+  {
+   "q": "vize için elçilik",
+   "katman": [
+    "konsolosluk"
+   ]
+  },
+  {
+   "q": "sahipsiz köpek yuvası",
+   "katman": [
+    "barinak"
+   ]
+  },
+  {
+   "q": "baraj gölü",
+   "katman": [
+    "baraj"
+   ]
+  },
+  {
+   "q": "en yüksek tepe",
+   "katman": [
+    "zirve"
+   ]
+  },
+  {
+   "q": "atıksu arıtma",
+   "katman": [
+    "aritma"
+   ]
+  },
+  {
+   "q": "deniz feneri",
+   "katman": [
+    "fener"
+   ]
+  },
+  {
+   "q": "tekne bağlama yeri",
+   "katman": [
+    "marina"
+   ]
+  },
+  {
+   "q": "hayvanat bahçesi",
+   "katman": [
+    "hayvanat"
+   ]
+  },
+  {
+   "q": "lunapark",
+   "katman": [
+    "lunapark"
+   ]
+  },
+  {
+   "q": "kayak yapacağım",
+   "katman": [
+    "kayak"
+   ]
+  },
+  {
+   "q": "kilise",
+   "katman": [
+    "kilise"
+   ]
+  },
+  {
+   "q": "köpek maması alacağım",
+   "katman": [
+    "petshop"
+   ]
+  },
+  {
+   "q": "defter kalem",
+   "katman": [
+    "kitapci"
+   ]
+  },
+  {
+   "q": "mont alacağım",
+   "katman": [
+    "giyim"
+   ]
+  },
+  {
+   "q": "telefon tamiri ve bilgisayar",
+   "katman": [
+    "elektronik"
+   ]
+  },
+  {
+   "q": "vida ve boya alacağım",
+   "katman": [
+    "yapi_market"
+   ]
+  },
+  {
+   "q": "koltuk takımı",
+   "katman": [
+    "mobilya"
+   ]
+  },
+  {
+   "q": "altın almak istiyorum",
+   "katman": [
+    "kuyumcu"
+   ]
+  },
+  {
+   "q": "gözlük camım kırıldı",
+   "katman": [
+    "optik"
+   ]
+  },
+  {
+   "q": "gece eğlenecek yer",
+   "katman": [
+    "bar"
+   ]
+  },
+  {
+   "q": "rent a car",
+   "katman": [
+    "arac_kiralama"
+   ]
+  },
+  {
+   "q": "ehliyet kursu",
+   "katman": [
+    "surucu_kursu"
+   ]
+  },
+  {
+   "q": "bisiklet kiralamak istiyorum",
+   "katman": [
+    "bisiklet_parki"
+   ]
+  },
+  {
+   "q": "yaşlı bakım evi",
+   "katman": [
+    "sosyal_hizmet"
+   ]
+  },
+  {
+   "q": "arabamı yıkatacağım",
+   "katman": [
+    "oto_yikama"
+   ]
+  },
+  {
+   "q": "satılık daire bakıyorum emlakçı",
+   "katman": [
+    "emlak"
+   ]
+  },
+  {
+   "q": "ilçe sınırları",
+   "katman": [
+    "ilce_siniri"
+   ]
+  },
+  {
+   "q": "mahalle sınırları",
+   "katman": [
+    "mahalle_siniri"
+   ]
+  },
+  {
+   "q": "en yakın ilkokul nerde",
+   "katman": [
+    "okul"
+   ]
+  },
+  {
+   "q": "lise",
+   "katman": [
+    "okul"
+   ]
+  },
+  {
+   "q": "4 yaşındaki kızım için anasınıfı",
+   "katman": [
+    "anaokulu"
+   ]
+  },
+  {
+   "q": "yüksekokul nerede",
+   "katman": [
+    "universite"
+   ]
+  },
+  {
+   "q": "devlet hastanesi",
+   "katman": [
+    "hastane"
+   ]
+  },
+  {
+   "q": "ameliyat olacağım büyük hastane",
+   "katman": [
+    "hastane"
+   ]
+  },
+  {
+   "q": "aşı yaptırmak istiyorum",
+   "katman": [
+    "saglik_merkezi"
+   ]
+  },
+  {
+   "q": "ilaç alacağım",
+   "katman": [
+    "eczane"
+   ]
+  }
+ ],
+ "yok": [
+  "deprem riski haritası",
+  "heyelan tehlike haritası",
+  "sel baskın risk bölgeleri",
+  "imar planı",
+  "1/1000 uygulama imar",
+  "bu arsanın imar durumu",
+  "metrekare fiyatları",
+  "kira fiyatları ortalaması",
+  "nüfus yoğunluğu",
+  "mahallenin nüfusu kaç",
+  "hava durumu yarın",
+  "yarın yağmur yağacak mı",
+  "canlı trafik yoğunluğu",
+  "trafik su an nasıl",
+  "otobüs ne zaman gelir",
+  "sefer saatleri",
+  "maç sonuçları",
+  "galatasaray kaçıncı sırada",
+  "yemek tarifi",
+  "menemen nasıl yapılır",
+  "dolar kuru",
+  "pazar günü açık olan eczane listesi",
+  "fay hattı",
+  "kadastro parsel sorgulama",
+  "tapu bilgisi",
+  "tapu harcı",
+  "okulların başarı sıralaması",
+  "en iyi doktor hangisi",
+  "suç oranları",
+  "hırsızlık olan mahalleler",
+  "hava kalitesi indeksi",
+  "gürültü haritası",
+  "ısı adası haritası",
+  "yer altı suyu seviyesi",
+  "toprak yapısı",
+  "likefaksiyon riski",
+  "tsunami riski",
+  "orman yangını riski",
+  "bölgenin tarihi",
+  "şehrin kuruluş hikâyesi",
+  "sokakların eski adları",
+  "uydu görüntüsü 1990",
+  "kuş bakışı 3d bina",
+  "bina yaşları",
+  "bina yükseklikleri",
+  "deniz seviyesi yükselmesi",
+  "güneş doğuş saati",
+  "ay evresi",
+  "bu yol ne zaman açılacak",
+  "yol çalışması ne zaman bitecek",
+  "belediye bütçesi",
+  "belediye başkanı kim",
+  "seçim sonuçları",
+  "sandık yerim",
+  "vergi dairesi çalışma saatleri",
+  "e-devlet şifre",
+  "uçak bileti fiyatı",
+  "en ucuz otel fiyatı",
+  "çevreyolu planı gelecek yıl",
+  "metro hattı projesi"
+ ],
+ "basvuru": [
+  {
+   "metin": "Sokağımızdaki lamba iki haftadır yanmıyor, akşamları çok karanlık.",
+   "konu": [
+    "aydinlatma"
+   ]
+  },
+  {
+   "metin": "Parkın yanındaki direkler sönük, kadınlar geceleri korkuyor.",
+   "konu": [
+    "aydinlatma"
+   ]
+  },
+  {
+   "metin": "Mahallede bütün sokak lambaları birden söndü.",
+   "konu": [
+    "aydinlatma"
+   ]
+  },
+  {
+   "metin": "Bizim caddede lambalar gündüz yanıyor, enerji boşa gidiyor.",
+   "konu": [
+    "aydinlatma"
+   ]
+  },
+  {
+   "metin": "Evimizin önündeki asfaltta büyük bir çukur var, arabalar zarar görüyor.",
+   "konu": [
+    "yol_cukur"
+   ]
+  },
+  {
+   "metin": "Yağmurdan sonra yolda çukurlar oluştu, motosikletliler düşüyor.",
+   "konu": [
+    "yol_cukur"
+   ]
+  },
+  {
+   "metin": "Kazı yapılan yer düzgün kapatılmadı, asfalt göçmüş durumda.",
+   "konu": [
+    "yol_cukur"
+   ]
+  },
+  {
+   "metin": "yolda çukur var lastiğim patladı acil bakın",
+   "konu": [
+    "yol_cukur"
+   ]
+  },
+  {
+   "metin": "Kaldırım taşları sökülmüş, yaşlı komşumuz takılıp düştü.",
+   "konu": [
+    "kaldirim"
+   ]
+  },
+  {
+   "metin": "Okulun önünde engelli rampası yok, tekerlekli sandalye çıkamıyor.",
+   "konu": [
+    "kaldirim"
+   ]
+  },
+  {
+   "metin": "Kaldırım çok dar ve kırık, bebek arabasıyla yürüyemiyoruz.",
+   "konu": [
+    "kaldirim"
+   ]
+  },
+  {
+   "metin": "Konteyner dolmuş çevreye taşıyor, birkaç gündür çöp alınmadı.",
+   "konu": [
+    "cop"
+   ]
+  },
+  {
+   "metin": "Çöp kamyonu bu hafta hiç uğramadı, kokmaya başladı.",
+   "konu": [
+    "cop"
+   ]
+  },
+  {
+   "metin": "Mahallemizdeki çöp kutusu kırılmış, kapağı yok.",
+   "konu": [
+    "cop"
+   ]
+  },
+  {
+   "metin": "çöp konteyneri yerinden çıkmış yolun ortasında duruyor",
+   "konu": [
+    "cop"
+   ]
+  },
+  {
+   "metin": "Sokaklar haftalardır süpürülmüyor, yapraklar ve kağıtlar birikti.",
+   "konu": [
+    "temizlik"
+   ]
+  },
+  {
+   "metin": "Pazar yerinden sonra yer pislik içinde kalıyor, yıkama yapılmıyor.",
+   "konu": [
+    "temizlik"
+   ]
+  },
+  {
+   "metin": "Park çevresinde sigara izmariti ve plastik şişe dolu, temizlik istiyoruz.",
+   "konu": [
+    "temizlik"
+   ]
+  },
+  {
+   "metin": "Biri boş arsaya moloz dökmüş, her gün kamyon geliyor.",
+   "konu": [
+    "moloz"
+   ]
+  },
+  {
+   "metin": "İnşaat atıkları yol kenarına bırakılmış, geçmek zor.",
+   "konu": [
+    "moloz"
+   ]
+  },
+  {
+   "metin": "Dere yatağına hafriyat toprak dökülüyor, gece ben gördük.",
+   "konu": [
+    "moloz"
+   ]
+  },
+  {
+   "metin": "Rögar tıkandı, sokağa pis su taşıyor.",
+   "konu": [
+    "kanalizasyon"
+   ]
+  },
+  {
+   "metin": "Binamızın önünde kanalizasyon kokusu geliyor, pis su akıyor.",
+   "konu": [
+    "kanalizasyon"
+   ]
+  },
+  {
+   "metin": "Mazgal değil rögar kapağı çukur kalmış, içinden pis koku çıkıyor.",
+   "konu": [
+    "kanalizasyon"
+   ]
+  },
+  {
+   "metin": "Sabahtan beri suyumuz yok, mahalle genelinde kesinti var.",
+   "konu": [
+    "su_ariza"
+   ]
+  },
+  {
+   "metin": "Ana boru patlamış, yol su içinde.",
+   "konu": [
+    "su_ariza"
+   ]
+  },
+  {
+   "metin": "Şebeke suyu bulanık geliyor, içmeye cesaret edemiyoruz.",
+   "konu": [
+    "su_ariza"
+   ]
+  },
+  {
+   "metin": "su yok 3 gündür ne zaman gelecek",
+   "konu": [
+    "su_ariza"
+   ]
+  },
+  {
+   "metin": "Yağmurda mazgallar tıkalı olduğu için sokak gölet oldu.",
+   "konu": [
+    "su_baskin"
+   ]
+  },
+  {
+   "metin": "Bodrum katımızı su bastı, yağmur suyu tahliyesi çalışmıyor.",
+   "konu": [
+    "su_baskin"
+   ]
+  },
+  {
+   "metin": "Alt geçit her yağışta suyla doluyor, arabalar mahsur kalıyor.",
+   "konu": [
+    "su_baskin"
+   ]
+  },
+  {
+   "metin": "Kocaman bir ağaç dalı evimizin camına deyiyor, budanması lazım.",
+   "konu": [
+    "agac"
+   ]
+  },
+  {
+   "metin": "Fırtınada ağaç devrildi yolu kapattı.",
+   "konu": [
+    "agac"
+   ]
+  },
+  {
+   "metin": "Parktaki kuru ağaç her an düşebilir.",
+   "konu": [
+    "agac"
+   ]
+  },
+  {
+   "metin": "Çocuk parkındaki salıncak kırık, çocuklar yaralanabilir.",
+   "konu": [
+    "park_bakim"
+   ]
+  },
+  {
+   "metin": "Parkta banklar sökülmüş, çimler bakımsız.",
+   "konu": [
+    "park_bakim"
+   ]
+  },
+  {
+   "metin": "Oyun alanının zemini çukur ve camlar kırık.",
+   "konu": [
+    "park_bakim"
+   ]
+  },
+  {
+   "metin": "Sokakta yaralı bir köpek yatıyor, yardım lazım.",
+   "konu": [
+    "hayvan"
+   ]
+  },
+  {
+   "metin": "Mahallede başıboş köpek sürüsü var, çocuklar korkuyor.",
+   "konu": [
+    "hayvan"
+   ]
+  },
+  {
+   "metin": "Bir kedi arabanın altında sıkışmış, ekip gönderin.",
+   "konu": [
+    "hayvan"
+   ]
+  },
+  {
+   "metin": "Apartman çevresinde fareler çoğaldı.",
+   "konu": [
+    "hasere"
+   ]
+  },
+  {
+   "metin": "Dere kenarında sivrisinekten oturulmuyor, ilaçlama yapılsın.",
+   "konu": [
+    "hasere"
+   ]
+  },
+  {
+   "metin": "Bodrumda hamam böceği istilası var, belediye ilaçlama yapar mı.",
+   "konu": [
+    "hasere"
+   ]
+  },
+  {
+   "metin": "Alt katımızdaki iş yeri gece 2ye kadar müzik yapıyor.",
+   "konu": [
+    "gurultu"
+   ]
+  },
+  {
+   "metin": "Üst komşunun tadilatı sabah 7de başlıyor, rahatsız oluyoruz.",
+   "konu": [
+    "gurultu"
+   ]
+  },
+  {
+   "metin": "Bar sabaha kadar yüksek sesle çalışıyor.",
+   "konu": [
+    "gurultu"
+   ]
+  },
+  {
+   "metin": "Fabrikadan her akşam siyah duman çıkıyor.",
+   "konu": [
+    "koku_hava"
+   ]
+  },
+  {
+   "metin": "Çöp yakıldığı için tüm mahalle dumanlı, nefes alamıyoruz.",
+   "konu": [
+    "koku_hava"
+   ]
+  },
+  {
+   "metin": "Arıtma tesisinden ağır koku yayılıyor.",
+   "konu": [
+    "koku_hava"
+   ]
+  },
+  {
+   "metin": "Kavşaktaki trafik ışığı çalışmıyor, kaza olacak.",
+   "konu": [
+    "trafik_isareti"
+   ]
+  },
+  {
+   "metin": "Dur levhası devrilmiş, yerde duruyor.",
+   "konu": [
+    "trafik_isareti"
+   ]
+  },
+  {
+   "metin": "Yaya geçidi çizgileri silinmiş, boyanması lazım.",
+   "konu": [
+    "trafik_isareti"
+   ]
+  },
+  {
+   "metin": "Garaj girişimizin önüne sürekli araç park ediyorlar.",
+   "konu": [
+    "otopark_isgal"
+   ]
+  },
+  {
+   "metin": "Çift sıra park yüzünden yol kapanıyor.",
+   "konu": [
+    "otopark_isgal"
+   ]
+  },
+  {
+   "metin": "Engelli park yerini normal araç işgal etmiş.",
+   "konu": [
+    "otopark_isgal"
+   ]
+  },
+  {
+   "metin": "Seyyar satıcılar kaldırımı tamamen kapatmış, geçit yok.",
+   "konu": [
+    "isgal"
+   ]
+  },
+  {
+   "metin": "Market kaldırıma raf koymuş, yürüyemiyoruz.",
+   "konu": [
+    "isgal"
+   ]
+  },
+  {
+   "metin": "Kafe masaları yaya yolunu işgal ediyor.",
+   "konu": [
+    "isgal"
+   ]
+  },
+  {
+   "metin": "49 numaralı otobüs sefer saati çok seyrek.",
+   "konu": [
+    "toplu_tasima"
+   ]
+  },
+  {
+   "metin": "Durakta çatı yok, yağmurda ıslanıyoruz.",
+   "konu": [
+    "toplu_tasima"
+   ]
+  },
+  {
+   "metin": "Otobüs şoförü durağa uğramadan geçti.",
+   "konu": [
+    "toplu_tasima"
+   ]
+  },
+  {
+   "metin": "Yan arsada izinsiz kat çıkılıyor.",
+   "konu": [
+    "kacak_yapi"
+   ]
+  },
+  {
+   "metin": "Binanın duvarı çatladı, yıkılma tehlikesi var.",
+   "konu": [
+    "kacak_yapi"
+   ]
+  },
+  {
+   "metin": "Eski metruk bina çökmek üzere, çocuklar içinde oynuyor.",
+   "konu": [
+    "kacak_yapi"
+   ]
+  },
+  {
+   "metin": "Bakkal son kullanma tarihi geçmiş ürün satıyor.",
+   "konu": [
+    "isyeri_denetim"
+   ]
+  },
+  {
+   "metin": "Restoranda hijyen yok, mutfak çok kirli.",
+   "konu": [
+    "isyeri_denetim"
+   ]
+  },
+  {
+   "metin": "Manav terazide hile yapıyor, etiket fiyatının üstünde istiyor.",
+   "konu": [
+    "isyeri_denetim"
+   ]
+  },
+  {
+   "metin": "Yalnız yaşayan yaşlı annem için evde bakım desteği istiyorum.",
+   "konu": [
+    "sosyal_yardim"
+   ]
+  },
+  {
+   "metin": "İş yok, kira ödeyemiyorum, yardım başvurusu nasıl yapılır.",
+   "konu": [
+    "sosyal_yardim"
+   ]
+  },
+  {
+   "metin": "Engelli oğlum için ev temizlik ve bakım hizmeti talep ediyorum.",
+   "konu": [
+    "sosyal_yardim"
+   ]
+  },
+  {
+   "metin": "Babamın cenaze nakil aracı istiyorum.",
+   "konu": [
+    "mezarlik_hizmet"
+   ]
+  },
+  {
+   "metin": "Mezarlıkta yollar bakımsız, çim biçilmemiş.",
+   "konu": [
+    "mezarlik_hizmet"
+   ]
+  },
+  {
+   "metin": "Mezar yeri için nereye başvuracağız, defin işlemleri.",
+   "konu": [
+    "mezarlik_hizmet"
+   ]
+  },
+  {
+   "metin": "Yollara tuz atılmamış, buz tutmuş kayıyoruz.",
+   "konu": [
+    "kar"
+   ]
+  },
+  {
+   "metin": "Kar yağdı sokak kapalı, kar küreği gelmedi.",
+   "konu": [
+    "kar"
+   ]
+  },
+  {
+   "metin": "Buzlanan kaldırımda bir komşu düştü, tuz dökülmeli.",
+   "konu": [
+    "kar"
+   ]
+  },
+  {
+   "metin": "Kavşakta çocuklarla dilenen gruplar rahatsız ediyor.",
+   "konu": [
+    "dilencilik_guvenlik"
+   ]
+  },
+  {
+   "metin": "Gece parkta gurup toplanıp kavga ediyor, zabita gelsin.",
+   "konu": [
+    "dilencilik_guvenlik"
+   ]
+  },
+  {
+   "metin": "Mahallede sürekli hırsızlık oluyor, devriye istiyoruz.",
+   "konu": [
+    "dilencilik_guvenlik"
+   ]
+  },
+  {
+   "metin": "Alt geçitte aydınlatma yok, geceleri girilmiyor.",
+   "konu": [
+    "aydinlatma"
+   ]
+  },
+  {
+   "metin": "Yol ortasındaki rögar kapağı çökmüş ve çukur olmuş.",
+   "konu": [
+    "yol_cukur"
+   ]
+  },
+  {
+   "metin": "Ağaç kökü kaldırımı kaldırmış, yürümek mümkün değil.",
+   "konu": [
+    "kaldirim"
+   ]
+  },
+  {
+   "metin": "Atık yağ ve cam kumbarası taşmış, toplanmıyor.",
+   "konu": [
+    "cop"
+   ]
+  },
+  {
+   "metin": "Tadilat artığı çuvallar sokakta haftalardır duruyor.",
+   "konu": [
+    "moloz"
+   ]
+  },
+  {
+   "metin": "Dere gibi pis su akıyor, kanal patlamış galiba.",
+   "konu": [
+    "kanalizasyon"
+   ]
+  },
+  {
+   "metin": "Hidrofor çalışmıyor su üst katlara çıkmıyor.",
+   "konu": [
+    "su_ariza"
+   ]
+  },
+  {
+   "metin": "Yağmur olunca ana yol nehre dönüyor, mazgal yetersiz.",
+   "konu": [
+    "su_baskin"
+   ]
+  },
+  {
+   "metin": "Elektrik tellerine değen ağaç dalları kesilsin.",
+   "konu": [
+    "agac"
+   ]
+  },
+  {
+   "metin": "Arı kovanı apartmana yerleşmiş, arı var.",
+   "konu": [
+    "hayvan"
+   ]
+  },
+  {
+   "metin": "Düğün salonu sabaha kadar davul zurna çalıyor.",
+   "konu": [
+    "gurultu"
+   ]
+  },
+  {
+   "metin": "Soba yakan komşulardan zehirli duman gelip evi dolduruyor.",
+   "konu": [
+    "koku_hava"
+   ]
+  },
+  {
+   "metin": "Okul önünde hız kesici ve levha yok, çok hızlı geçiyorlar.",
+   "konu": [
+    "trafik_isareti"
+   ]
+  },
+  {
+   "metin": "Otobüs durağına park eden araç otobüsü engelliyor.",
+   "konu": [
+    "otopark_isgal"
+   ]
+  },
+  {
+   "metin": "Pazarcı tezgahları gece de kaldırıp toplanmıyor, yol kapalı.",
+   "konu": [
+    "isgal"
+   ]
+  },
+  {
+   "metin": "Metro asansörü bozuk, yaşlı ve engelliler kullanamıyor.",
+   "konu": [
+    "toplu_tasima"
+   ]
+  },
+  {
+   "metin": "Çatıda kaçak kat yapılıyor, gece sabaha kadar çalışıyorlar.",
+   "konu": [
+    "kacak_yapi"
+   ]
+  },
+  {
+   "metin": "Eczane ürün fiyatlarını aşırı yüksek satıyor, denetim yapın.",
+   "konu": [
+    "isyeri_denetim"
+   ]
+  },
+  {
+   "metin": "Kömür ve gıda yardımı için başvuru yapmak istiyorum.",
+   "konu": [
+    "sosyal_yardim"
+   ]
+  },
+  {
+   "metin": "Mezarlık çeşmesinde su akmıyor.",
+   "konu": [
+    "mezarlik_hizmet"
+   ]
+  },
+  {
+   "metin": "Otobüs durağı önündeki kar yığını yolu daraltıyor.",
+   "konu": [
+    "kar"
+   ]
+  },
+  {
+   "metin": "Alt geçitte sürekli ayyaş gruplar var, kimse geçemiyor.",
+   "konu": [
+    "dilencilik_guvenlik"
+   ]
+  },
+  {
+   "metin": "Cami önündeki çöp ve yaprak kalabalığı temizlenmedi.",
+   "konu": [
+    "temizlik"
+   ]
+  },
+  {
+   "metin": "Parktaki spor aletleri paslanmış ve tehlikeli.",
+   "konu": [
+    "park_bakim"
+   ]
+  },
+  {
+   "metin": "Terk edilmiş evde fare ve yılan görüldü.",
+   "konu": [
+    "hasere"
+   ]
+  },
+  {
+   "metin": "Parktaki aydınlatma direğinin kabloları ortada, akım riski var.",
+   "konu": [
+    "aydinlatma"
+   ]
+  },
+  {
+   "metin": "Köprü girişinde asfalt yarılmış.",
+   "konu": [
+    "yol_cukur"
+   ]
+  },
+  {
+   "metin": "Deniz kenarında plajda çöp yığılmış.",
+   "konu": [
+    "temizlik"
+   ]
+  },
+  {
+   "metin": "Yola uzanan dal tır ve otobüsleri engelliyor.",
+   "konu": [
+    "agac"
+   ]
+  },
+  {
+   "metin": "köpek sürüsü sabah okul yolunda saldırdı",
+   "konu": [
+    "hayvan"
+   ]
+  },
+  {
+   "metin": "Rögar koku yapıyor bütün yaz bunaldık.",
+   "konu": [
+    "kanalizasyon"
+   ]
+  }
+ ],
+ "ciftler": [
+  {
+   "a": "Sokaktaki lamba yanmıyor, karanlık.",
+   "b": "Bizim sokağın aydınlatması bozuk, akşamları hiç bir şey görünmüyor.",
+   "ayni": true
+  },
+  {
+   "a": "Konteyner taşmış, çöp yola döküldü.",
+   "b": "Çöp kutusu dolu, çevreye pislik yayılıyor.",
+   "ayni": true
+  },
+  {
+   "a": "Evimin önünde büyük bir çukur var.",
+   "b": "Asfaltta çukur oluşmuş, araç geçerken sallanıyor.",
+   "ayni": true
+  },
+  {
+   "a": "Rögar tıkanmış pis su akıyor.",
+   "b": "Kanalizasyon taştı, sokak kokuyor.",
+   "ayni": true
+  },
+  {
+   "a": "Suyumuz kesik, sabahtan beri yok.",
+   "b": "Mahallede su gelmiyor, ne zaman gelecek?",
+   "ayni": true
+  },
+  {
+   "a": "Kaldırım taşları kırık, düştüm.",
+   "b": "Yaya kaldırımı bozuk, yaşlı komşu takıldı.",
+   "ayni": true
+  },
+  {
+   "a": "Ağaç devrilmiş yolu kapatmış.",
+   "b": "Fırtınada büyük dal yola yıkıldı, geçilmiyor.",
+   "ayni": true
+  },
+  {
+   "a": "Sokak köpekleri saldırıyor.",
+   "b": "Başıboş köpekler okul yolunda çocukları korkutuyor.",
+   "ayni": true
+  },
+  {
+   "a": "Yağmurda mazgal tıkalı, sokak gölet.",
+   "b": "Su baskını yaşanıyor, yağmur suyu gitmiyor.",
+   "ayni": true
+  },
+  {
+   "a": "Park kırık salıncaklı, çocuk düşebilir.",
+   "b": "Oyun alanında salıncak zinciri kopmus.",
+   "ayni": true
+  },
+  {
+   "a": "Kavşakta ışık çalışmıyor.",
+   "b": "Trafik lambası söndü, araçlar birbirine giriyor.",
+   "ayni": true
+  },
+  {
+   "a": "Dur levhası yerde yatıyor.",
+   "b": "Kavşakta dur işareti devrilmiş.",
+   "ayni": true
+  },
+  {
+   "a": "Kaçak kat çıkılıyor yan arsada.",
+   "b": "Izinsiz inşaat gece gündüz devam ediyor, ruhsat yok.",
+   "ayni": true
+  },
+  {
+   "a": "Seyyar satıcılar kaldırımı kapatmış.",
+   "b": "Kaldırımda tezgah açılmış yaya geçemiyor.",
+   "ayni": true
+  },
+  {
+   "a": "Garaj önüme araç park etmişler.",
+   "b": "Giriş kapımın önünü kapatan hatalı park eden araç var.",
+   "ayni": true
+  },
+  {
+   "a": "Bar gece sabaha kadar çok ses yapıyor.",
+   "b": "Gece 3 e kadar müzik sesinden uyuyamıyoruz.",
+   "ayni": true
+  },
+  {
+   "a": "Fabrika siyah duman çıkarıyor.",
+   "b": "Çok kötü iş yeri dumanı var, nefes alamıyoruz.",
+   "ayni": true
+  },
+  {
+   "a": "Yollar buz tutmuş, kayıyoruz.",
+   "b": "Buzlanma var tuz atılmadı.",
+   "ayni": true
+  },
+  {
+   "a": "Arsaya moloz döküyorlar.",
+   "b": "Boş arazide hafriyat kamyonları toprak boşaltıyor.",
+   "ayni": true
+  },
+  {
+   "a": "Durakta çatı yok yağmur yiyoruz.",
+   "b": "Otobüs durağında sığınak yok, ıslanıyoruz.",
+   "ayni": true
+  },
+  {
+   "a": "Yaya geçidinin boyası silinmiş.",
+   "b": "Zebra çizgileri görünmüyor, boyansın.",
+   "ayni": true
+  },
+  {
+   "a": "Mahallede fare çok oldu.",
+   "b": "Fare istilası var, ilaçlama lazım.",
+   "ayni": true
+  },
+  {
+   "a": "Eski bina yıkılacak gibi.",
+   "b": "Metruk binanın duvarı dökülüyor, tehlikeli.",
+   "ayni": true
+  },
+  {
+   "a": "Ağaç dalı kablolara değiyor.",
+   "b": "Elektrik kablosuna değen dal budanmalı.",
+   "ayni": true
+  },
+  {
+   "a": "Yaşlı annem için evde bakım istiyorum.",
+   "b": "Evde bakım hizmeti verir mısınız, annem yatalak.",
+   "ayni": true
+  },
+  {
+   "a": "Çöp kamyonu uğramadı 4 gündür.",
+   "b": "Çöp toplanmıyor haftadır, kokuyor.",
+   "ayni": true
+  },
+  {
+   "a": "Sokak süpürülmüyor, pislik dolu.",
+   "b": "Caddelerde temizlik yapılmıyor, yapraklar birikti.",
+   "ayni": true
+  },
+  {
+   "a": "Boru patladı su akıyor yolda.",
+   "b": "Ana su borusu patlamış, sokak nehir gibi.",
+   "ayni": true
+  },
+  {
+   "a": "Rampa yok, tekerlekli sandalye ile giremiyorum.",
+   "b": "Engelli rampası bulunmuyor bina önünde.",
+   "ayni": true
+  },
+  {
+   "a": "Bakkal bozuk ürün satıyor.",
+   "b": "Markette tarihi geçmiş ürünler var, denetlensin.",
+   "ayni": true
+  },
+  {
+   "a": "Dilenciler kavşakta rahatsız ediyor.",
+   "b": "Işıkta çocuklarla para isteyenler araç camına vuruyor.",
+   "ayni": true
+  },
+  {
+   "a": "Mezarlık yolları bakımsız.",
+   "b": "Mezarlığın çimleri uzamış, yürünmüyor.",
+   "ayni": true
+  },
+  {
+   "a": "Sivrisinek çok oldu dere yanında.",
+   "b": "Dere kenarında sivrisinek bastırdı, ilaçlama yapılmalı.",
+   "ayni": true
+  },
+  {
+   "a": "Alt geçit karanlık.",
+   "b": "Geçitte lamba yok, geceleri korkunç.",
+   "ayni": true
+  },
+  {
+   "a": "Yaralı kedi var bahçede.",
+   "b": "Bir kedi yaralanmış yatıyor, kurtarın.",
+   "ayni": true
+  },
+  {
+   "a": "Kar küreği gelmedi, yol kapalı.",
+   "b": "Kar birikmiş arabalar çıkmıyor.",
+   "ayni": true
+  },
+  {
+   "a": "Otobüs seferleri çok az.",
+   "b": "Hatta otobüs gelmiyor, 40 dakika bekliyorum.",
+   "ayni": true
+  },
+  {
+   "a": "Rögar kapağı açık tehlikeli.",
+   "b": "Yolda kapaksız rögar var, biri düşecek.",
+   "ayni": true
+  },
+  {
+   "a": "Çocuk parkında cam kırığı var.",
+   "b": "Oyun parkının zemini kırık cam dolu.",
+   "ayni": true
+  },
+  {
+   "a": "Yağmurda yol nehir oldu mazgallar kapalı.",
+   "b": "Sağnak yağışta caddede su birikti, tahliye yok.",
+   "ayni": true
+  },
+  {
+   "a": "Konteyner taşmış çöp yola döküldü.",
+   "b": "Yol kenarına moloz ve inşaat atığı bırakılmış.",
+   "ayni": false
+  },
+  {
+   "a": "Sokak lambası yanmıyor.",
+   "b": "Trafik ışığı çalışmıyor.",
+   "ayni": false
+  },
+  {
+   "a": "Kaldırımdaki kırık taş yüzünden düştüm.",
+   "b": "Yolda asfalt çukuru var.",
+   "ayni": false
+  },
+  {
+   "a": "Rögar tıkalı pis su akıyor.",
+   "b": "Yağmur mazgalı tıkalı, sokak su altında.",
+   "ayni": false
+  },
+  {
+   "a": "Su kesik, boru patlak.",
+   "b": "Kanalizasyon kokusu geliyor.",
+   "ayni": false
+  },
+  {
+   "a": "Ağaç devrilmiş.",
+   "b": "Parktaki oyun aleti kırık.",
+   "ayni": false
+  },
+  {
+   "a": "Sokak köpekleri saldırıyor.",
+   "b": "Sivrisinek ve sinek çok oldu.",
+   "ayni": false
+  },
+  {
+   "a": "Bar gürültüsü rahatsız ediyor.",
+   "b": "Fabrika dumanı koku yapıyor.",
+   "ayni": false
+  },
+  {
+   "a": "Kaldırımda seyyar satıcı var.",
+   "b": "Kaldırıma araç park etmiş.",
+   "ayni": false
+  },
+  {
+   "a": "Dur levhası devrilmiş.",
+   "b": "Yaya geçidi çizgisi silinmiş.",
+   "ayni": false
+  },
+  {
+   "a": "Otobüs durağında çatı yok.",
+   "b": "Otobüs seferi seyrek.",
+   "ayni": false
+  },
+  {
+   "a": "Kaçak kat yapılıyor.",
+   "b": "Metruk bina yıkılacak gibi.",
+   "ayni": false
+  },
+  {
+   "a": "Çöp kamyonu uğramadı.",
+   "b": "Sokak süpürülmüyor.",
+   "ayni": false
+  },
+  {
+   "a": "Mezarlık çimleri uzamış.",
+   "b": "Parkta çimler uzamış.",
+   "ayni": false
+  },
+  {
+   "a": "Dilenci çocuklar kavşakta.",
+   "b": "Hırsızlık çok oldu mahallede.",
+   "ayni": false
+  },
+  {
+   "a": "Kar yağdı yol kapalı.",
+   "b": "Yollar buz tutmuş tuz yok.",
+   "ayni": false
+  },
+  {
+   "a": "Evde bakım istiyorum yaşlı annem.",
+   "b": "Fakirim kira yardımı nasıl alınır.",
+   "ayni": false
+  },
+  {
+   "a": "Restoran kirli denetim yapın.",
+   "b": "Bakkal fiyat farkı yapıyor, etiket yok.",
+   "ayni": false
+  },
+  {
+   "a": "Ağaç dalı kablolara değiyor.",
+   "b": "Sokak lambası kablosu sarkıyor.",
+   "ayni": false
+  },
+  {
+   "a": "Alt geçitte lamba yok.",
+   "b": "Alt geçit su dolu.",
+   "ayni": false
+  },
+  {
+   "a": "Park lambası yanmıyor.",
+   "b": "Parkta bank kırık.",
+   "ayni": false
+  },
+  {
+   "a": "Köpek yaralı yatıyor.",
+   "b": "Fare çoğaldı.",
+   "ayni": false
+  },
+  {
+   "a": "Rampa yok.",
+   "b": "Kaldırım çok dar.",
+   "ayni": false
+  },
+  {
+   "a": "Kavşakta ışık yanmıyor, kaza olacak.",
+   "b": "Kavşakta yol çukuru var, kaza olacak.",
+   "ayni": false
+  },
+  {
+   "a": "Çöp kutusu kırık.",
+   "b": "Çöp kutusu dolu taşıyor.",
+   "ayni": false
+  },
+  {
+   "a": "Sokağa moloz atılmış.",
+   "b": "Sokağa çöp torbaları bırakılmış.",
+   "ayni": false
+  },
+  {
+   "a": "Garaj önüne park edilmiş.",
+   "b": "Engelli yerine park edilmiş.",
+   "ayni": false
+  },
+  {
+   "a": "Su baskını, mazgal tıkalı.",
+   "b": "Rögar tıkalı, pis koku.",
+   "ayni": false
+  },
+  {
+   "a": "Yol çukur çizgiler silik.",
+   "b": "Yol ortası çukur, asfalt döküntü.",
+   "ayni": false
+  },
+  {
+   "a": "Duman çıkaran soba.",
+   "b": "Gece müzik gürültüsü.",
+   "ayni": false
+  },
+  {
+   "a": "Kazı yapılmış yol kapatılmamış.",
+   "b": "Kazı çukuru yüzünden su kesilmiş.",
+   "ayni": false
+  },
+  {
+   "a": "Fabrikadan siyah duman çıkıyor.",
+   "b": "Gece sokakta yüksek sesli müzik var.",
+   "ayni": false
+  },
+  {
+   "a": "Bodrumu su bastı yağmurdan.",
+   "b": "Bodrumda boru patlamış su bastı.",
+   "ayni": false
+  },
+  {
+   "a": "Zabita seyyar satıcıyı kaldırsın.",
+   "b": "Kafe masaları yolu kapatmış.",
+   "ayni": false
+  },
+  {
+   "a": "Mezarlıkta çeşme bozuk.",
+   "b": "Mezarlıkta cenaze arabası yok.",
+   "ayni": false
+  },
+  {
+   "a": "Park temizlik yapılmamış, çöp dolu.",
+   "b": "Parktaki salıncak kırık.",
+   "ayni": false
+  },
+  {
+   "a": "Işık direğinde akım var çıkış.",
+   "b": "Sokak lambası sönük.",
+   "ayni": false
+  },
+  {
+   "a": "Otobüs yok.",
+   "b": "Durak bank kırık, yağmurdan korunak yok.",
+   "ayni": false
+  },
+  {
+   "a": "Üst kat tadilat sesi.",
+   "b": "Alt kat iş yeri gece sesi.",
+   "ayni": false
+  },
+  {
+   "a": "Yan komşunun çatı kaçak ekleniyor.",
+   "b": "Binanın kolonu çatlamış, göçme riski.",
+   "ayni": false
+  }
+ ],
+ "notlar": [
+  "basvuru[88] (hayvan): arı kovanı daha çok haşere (hasere) konusuna da girebilir, belirsiz.",
+  "basvuru[92] (otopark_isgal): otobüs durağını engelleyen hatalı park, toplu_tasima ile de örtüşür.",
+  "basvuru[23] (kanalizasyon): çukur kalmış rögar kapağı yol_cukur ile de karışabilir.",
+  "basvuru[83] (moloz): tadilat artığı çuvalları cop konusuna da girebilir.",
+  "ciftler[76] (ayni=false): direkte akım çıkışı ile sönük sokak lambası aynı direk olabilir, true sayılabilir.",
+  "ciftler[64] (ayni=false): çöp kutusu kırık / dolu iki şikâyet aynı kutuyu anlatıyor olabilir, true sayılabilir.",
+  "ciftler[72] (ayni=false): aynı bodrumda su baskını; neden farklı yazılmış ama aynı fiziksel sorun olabilir.",
+  "ciftler[70] (ayni=false): kazı yeri ile su kesintisi aynı kazıya bağlı olabilir, true sayılabilir."
+ ]
+}

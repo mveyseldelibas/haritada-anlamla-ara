@@ -1,0 +1,104 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Haritada anlamla ara</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"><style>
+*{box-sizing:border-box}html,body,#harita{margin:0;height:100%}body{font:15px/1.45 system-ui,"Segoe UI",sans-serif;color:#16232b}
+#panel{position:absolute;z-index:2;left:16px;top:16px;width:370px;max-height:calc(100% - 32px);overflow:auto;background:#fff;border-radius:10px;box-shadow:0 2px 14px #0003;padding:16px}
+h1{font-size:18px;margin:0 0 2px}p{margin:0}.soluk{color:#55666f;font-size:13px}form{display:flex;gap:8px;margin:12px 0 8px}
+input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #93a4ad;border-radius:8px}button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid #c3ced4;background:#fff;color:inherit}
+form button{background:#0b5c6b;border-color:#0b5c6b;color:#fff;padding:0 16px;min-height:44px}:focus-visible{outline:3px solid #e39a1b;outline-offset:1px}
+.ornek{display:flex;flex-wrap:wrap;gap:6px}.ornek button{font-size:13px;padding:6px 10px;background:#f1f5f6}
+#durum{margin:14px 0 8px;font-weight:600}
+.bilge{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:14px;line-height:1.4}.bilge input{width:20px;height:20px;margin:1px 0 0;flex:none}.bilge[hidden]{display:none}#durum.uyari{font-weight:400;background:#fff4dc;border-left:4px solid #e39a1b;padding:8px 10px}
+.aday{display:flex;width:100%;align-items:center;gap:10px;text-align:left;padding:10px 12px;margin-bottom:6px;min-height:48px}.aday:hover{background:#f1f5f6}.aday b{flex:1;font-weight:600}.aday[aria-pressed=true]{border-color:#0b5c6b;background:#e6f2f4}
+.sayi{color:#55666f;font-size:13px;white-space:nowrap}h2{font-size:14px;margin:16px 0 6px}.acik{display:flex;align-items:center;gap:8px;padding:2px 0}.acik span:nth-child(2){flex:1}.renk{width:14px;height:14px;border-radius:4px;flex:none}.acik button{width:36px;height:36px;font-size:18px;line-height:1}
+.tablo{display:block;padding:9px 12px;margin-bottom:6px;border:1px solid #c3ced4;border-radius:8px;text-decoration:none}.tablo:hover{background:#f1f5f6}.tablo small{display:block;color:#55666f}.acik small{display:block;color:#55666f;font-size:12px}.ust{display:flex;align-items:center;gap:8px;margin-top:8px}select,textarea{font:inherit;padding:8px 10px;border:1px solid #93a4ad;border-radius:8px;background:#fff;color:inherit}select{flex:1;min-height:40px}textarea{width:100%;resize:vertical;font-size:16px}
+.sekme{display:flex;margin-top:12px;border-bottom:1px solid #c3ced4}.sekme button{border:0;border-radius:0;padding:10px 12px;border-bottom:3px solid transparent;margin-bottom:-1px}.sekme [aria-selected=true]{border-color:#0b5c6b;font-weight:600}
+.et{display:block;margin:12px 0 4px;font-weight:600}.ana{background:#0b5c6b;border-color:#0b5c6b;color:#fff;min-height:44px;padding:0 16px;margin-top:8px}#b2 #bSonuc{margin-top:12px}.kutu{border:1px solid #c3ced4;border-radius:8px;padding:10px 12px;margin-bottom:6px}.kutu b{display:block}.kutu small{color:#55666f}.kutu button{padding:6px 10px;margin-top:8px;margin-right:6px;min-height:36px}[hidden]{display:none!important}
+#alt{margin-top:14px;padding-top:10px;border-top:1px solid #dde4e7}a{color:#0b5c6b}.maplibregl-popup-content{font:14px system-ui;padding:10px 26px 10px 12px}
+@media(max-width:640px){#panel{left:8px;right:8px;top:8px;width:auto;max-height:56%;padding:12px}.arandi #ornek{display:none}}
+</style></head><body><div id="harita"></div><main id="panel"><h1>Haritada anlamla ara</h1><div class="ust"><label for="il">İl</label><select id="il"></select></div>
+<div class="sekme" role="tablist"><button type="button" role="tab" id="s1" aria-controls="b1" aria-selected="true">Haritada ara</button><button type="button" role="tab" id="s2" aria-controls="b2" aria-selected="false">Sorun bildir (deneme)</button></div>
+<div id="b1" role="tabpanel" aria-labelledby="s1"><form id="f"><input id="q" aria-label="Aradığın şey" maxlength="200" autocomplete="off" placeholder="çocukların oynayabileceği yerler"><button>Ara</button></form>
+<label class="bilge"><input type="checkbox" id="bilgeSec"><span>Gerçek BİLGE modeliyle ara: daha isabetli, ekran kartında çalışır; ilk seferde yaklaşık 1,3 GB iner, sonra tarayıcıda kalır.</span></label>
+<div class="ornek" id="ornek"></div><div id="durum" role="status" hidden></div><div id="adaylar"></div><section id="tabloKutu" hidden><h2>İlgili tablolar</h2><div id="tablolar"></div></section></div><div id="b2" role="tabpanel" aria-labelledby="s2" hidden><p class="soluk">Bu bir denemedir, hiçbir kuruma gönderilmez. Kayıtlar yalnız bu tarayıcıda durur.</p>
+<label class="et" for="metin">Sorun ne?</label><textarea id="metin" rows="3" maxlength="500" placeholder="sokağımdaki lamba üç gündür yanmıyor"></textarea>
+<p id="yerDurum" class="soluk">Yeri göstermek için haritaya tıkla.</p><button type="button" class="ana" id="incele">İlgili birimi bul</button>
+<div id="bSonuc" role="status"></div><h2 id="kayitBaslik" hidden></h2><div id="kayitlar"></div></div><section id="acikKutu" hidden><h2>Haritada açık</h2><div id="acik"></div></section>
+<div id="alt" class="soluk"><p>Veri: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap katkıcıları</a>, 12 Kasım 2026; Sakarya’da ayrıca <a href="https://veri.sakarya.bel.tr/license" target="_blank" rel="noopener">Büyükşehir Belediyesi Açık Veri Portalı</a>. Kayıtlar eksik ya da eski olabilir. Resmî bir uygulama değildir.</p><p style="margin-top:6px">Arama: <a href="https://bilge.gov.tr/license" target="_blank" rel="noopener">Bilge ile geliştirilmiştir</a>. Yazdığın metin bu bilgisayardan çıkmaz.</p></div></main>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script><script>
+const $=i=>document.getElementById(i),acik=new Map(),RENK=["#c2410c","#1d4ed8","#15803d","#9333ea","#be123c","#0e7490","#a16207","#4d5b63"];let sira=0,son=null,istekNo=0;
+const GENIS=new Set(["orman","tarim","konut","sanayi","gol","sulak","maden","ilce_siniri","mahalle_siniri"]);
+const KIP="sunucu";let baglanti,isci,isNo=0;const bekle=new Map();   // KIP: sunucu (kod/sunucu.py), gradio (kod/space_hazirla.py), tarayici (ogrenci/statik_hazirla.py)
+const sade1=(t,n)=>t.split(/\s+/).filter(Boolean).join(" ").slice(0,n);
+function isciye(ad,v){if(!isci){isci=new Worker("motor.js",{type:"module"});isci.onmessage=({data:d})=>{if(d.ilerleme){bilgeIlerleme(d.ilerleme);return}if(d.bilge_kayip){bilgeKayip(d.bilge_kayip);return}const b=bekle.get(d.no);bekle.delete(d.no);if(b)d.hata?b[1](Error(d.hata)):b[0](d.y)};isci.onerror=e=>{for(const b of bekle.values())b[1](Error(e.message||"çekirdek açılmadı"));bekle.clear();isci=null}}
+ const no=++isNo;return new Promise((t,r)=>{bekle.set(no,[t,r]);isci.postMessage({no,ad,v,kok:new URL("./",location.href).href})})}
+async function veriAl(il,id){if(KIP!=="tarayici"){const r=await fetch("/veri/"+il+"/"+id);if(!r.ok)throw 0;return r.json()}
+ const r=await fetch("veri/il/"+il+"/"+id+".geojson.gz");if(!r.ok)throw 0;const b=new Uint8Array(await r.arrayBuffer());
+ return JSON.parse(b[0]===31&&b[1]===139?await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).text():new TextDecoder().decode(b))}
+let modelHazir=KIP!=="tarayici";if(!modelHazir)isciye("hazir",{}).then(()=>modelHazir=true,()=>{});
+// Gerçek BİLGE: sorgular 8 bitlik Bilge-embedding-1B ile ekran kartında (WebGPU) kodlanır; ~1,3 GB bir kez iner. WebGPU yoksa öğrenci model sürer.
+// Seçim bu tarayıcıda hatırlanır; ?bilge=1 açar, ?bilge=<adres> başka bir ağırlık adresi verir (yerel deneme).
+const BILGE_ADRES="https://huggingface.co/mvdelibas/haritada-anlamla-ara-bilge-8bit/resolve/main/";
+const BP=new URLSearchParams(location.search).get("bilge");let BILGE=BP||(localStorage.getItem("bilge")==="1"?"1":null);let bilgeKip="ogrenci";
+function bilgeIlerleme({katman,toplam}){const d=document.getElementById("durum");d.hidden=false;d.textContent=katman<toplam?`Gerçek BİLGE modeli yükleniyor: ${katman}/${toplam} katman`:"Gerçek BİLGE hazır (ekran kartında)."}
+const bSec=document.getElementById("bilgeSec"),bDurum=s=>{const d=document.getElementById("durum");d.hidden=false;d.textContent=s};
+function bilgeKayip(m){bilgeKip="ogrenci";bSec.checked=false;bSec.disabled=false;bDurum("Gerçek BİLGE durdu ("+m+"); küçük model kullanılıyor. Yeniden denemek için kutuyu işaretle.")}
+function bilgeAc(){if(!("gpu" in navigator)){bSec.checked=false;bDurum("Bu tarayıcıda ekran kartı desteği (WebGPU) yok; küçük model kullanılıyor.");return}
+ bSec.checked=true;bSec.disabled=true;bDurum("Gerçek BİLGE modeli yükleniyor…");
+ isciye("bilge",{adres:new URL(BILGE&&BILGE!=="1"?BILGE:BILGE_ADRES,location.href).href}).then(()=>{bilgeKip="bilge";bSec.disabled=false;bDurum("Gerçek BİLGE hazır (ekran kartında).")},e=>{bSec.checked=false;bSec.disabled=false;bilgeKip="ogrenci";bDurum("Gerçek BİLGE açılamadı ("+e.message+"); küçük model kullanılıyor.")})}
+if(KIP!=="tarayici")bSec.closest("label").hidden=true;
+else{bSec.onchange=()=>{if(bSec.checked){localStorage.setItem("bilge","1");bilgeAc()}else{localStorage.removeItem("bilge");bilgeKip="ogrenci";isciye("ogrenciye",{});bDurum("Küçük model kullanılıyor.")}};if(BILGE)bilgeAc()}
+const bekliyor=()=>modelHazir?"Aranıyor…":"Arama modeli yükleniyor (ilk açılışta yaklaşık 40 MB)…";
+async function iste(ad,v){let y;
+ if(KIP==="tarayici"){y=await isciye(ad,ad==="ara"?{il:v.il,q:sade1(v.q,200)}:{metin:sade1(v.metin,500),yakin:v.yakin.slice(0,50)});modelHazir=true}
+ else if(KIP==="gradio"){baglanti??=import("https://cdn.jsdelivr.net/npm/@gradio/client@2.9.0/dist/index.min.js").then(m=>m.Client.connect(location.origin)).catch(e=>{baglanti=null;throw e});y=(await(await baglanti).predict("/"+ad,v)).data[0]}
+ else{const r=ad==="ara"?await fetch("/ara?il="+v.il+"&q="+encodeURIComponent(v.q)):await fetch("/"+ad,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(v)});y=await r.json()}
+ if(y.hata)throw Object.assign(Error(y.hata),{goster:1});return y}
+const hata=(e,ne)=>{console.error(e);return e.goster?e.message:/quota|GPU/i.test(e.message||"")?"Bugünkü ücretsiz kullanım hakkın dolmuş olabilir. Daha sonra yeniden dene.":ne+" şu an çalışmadı. Biraz sonra yeniden dene."};
+const dar=()=>innerWidth<=640;const bosluk=()=>dar()?{top:innerHeight*.58,bottom:20,left:20,right:20}:{left:410,top:40,right:40,bottom:40};let iller=[],il="54",yer=null,isaret=null;
+const h=new maplibregl.Map({container:"harita",style:"https://tiles.openfreemap.org/styles/positron",bounds:[[25.6,35.8],[44.9,42.2]],fitBoundsOptions:{padding:bosluk()}});h.addControl(new maplibregl.NavigationControl({showCompass:false}),"bottom-right");
+const hazir=new Promise(r=>h.once("style.load",r));
+function el(t,c,m){const e=document.createElement(t);if(c)e.className=c;if(m!=null)e.textContent=m;return e}
+for(const o of ["depremde nereye gideceğiz","kedim hastalandı","İzmir'de denize girilecek yer","elektrikli arabamı nerede şarj ederim"]){const b=el("button","",o);b.type="button";b.onclick=()=>{$("q").value=o;ara(o)};$("ornek").append(b)}
+$("f").onsubmit=e=>{e.preventDefault();ara($("q").value.trim())};
+function durum(m,u){const d=$("durum");d.hidden=!m;d.textContent=m||"";d.className=u?"uyari":""}
+async function ara(q){if(q.length<2){istekNo++;son=null;$("adaylar").replaceChildren();$("tabloKutu").hidden=true;durum("En az iki harf yaz.",1);return}const no=++istekNo;$("panel").classList.add("arandi");durum(bekliyor());$("adaylar").replaceChildren();$("tabloKutu").hidden=true;
+ try{const v=await iste("ara",{q,il});if(no!==istekNo)return;if(v.il!==il)await ilSec(v.il);son=v;ciz()}catch(e){if(no===istekNo)durum(hata(e,"Arama"),1)}}
+function ciz(){if(!son)return;const T=son.tablolar||[];$("tabloKutu").hidden=!T.length;$("adaylar").before(...(son.bulundu?[]:[$("tabloKutu")]));if(son.bulundu)$("adaylar").after($("tabloKutu"));$("tablolar").replaceChildren(...T.map(t=>{const a=el("a","tablo",t.ad);a.href=t.sayfa;a.target="_blank";a.rel="noopener";a.append(el("small","",t.kapi+", yeni sekmede açılır"));return a}));const ilAd=iller.find(i=>i.plaka===il).ad;
+ if(son.yalniz_il)durum(ilAd+" açıldı. Ne aradığını yaz.");else if(son.kayit_yok)durum(ilAd+" için “"+son.kayit_yok+"” kaydı yok. En yakın katmanlar:",1);else if(son.bulundu)durum("Hangisini açayım? Hiçbiri değilse bu haritada yoktur.");
+ else if(T.length)durum("Haritada bulamadım ama ilgili olabilecek bir tablo var.");else durum(son.olmayan?"Bu haritada böyle bir katman yok gibi ("+son.olmayan+"). En yakınlar:":"Emin değilim. Aradığın bunlardan biri olabilir; değilse bu haritada yoktur.",1);
+ $("adaylar").replaceChildren(...son.adaylar.map(a=>{const b=el("button","aday");b.type="button";b.setAttribute("aria-pressed",acik.has(a.id));b.append(el("b","",a.ad),el("span","sayi",acik.has(a.id)?"açık":a.sayi.toLocaleString("tr")+" kayıt"));b.onclick=()=>acik.has(a.id)?kapat(a.id):ac(a);return b}))}
+function sinir(fc){const b=new maplibregl.LngLatBounds(),y=c=>typeof c[0]==="number"?b.extend(c):c.forEach(y);fc.features.forEach(f=>f.geometry.coordinates&&y(f.geometry.coordinates));return b}
+async function ac(a){if(acik.has(a.id))return;const renk=RENK[sira++%RENK.length];acik.set(a.id,{...a,renk});ciz();liste();
+ try{const [fc]=await Promise.all([veriAl(il,a.id),hazir]);if(!acik.has(a.id)||h.getSource(a.id))return;
+ const n=[];for(const f of fc.features){if(f.geometry.type==="Point")n.push(f);else if(!GENIS.has(a.id)&&f.geometry.type.includes("Polygon")){n.push({type:"Feature",properties:f.properties,geometry:{type:"Point",coordinates:sinir({features:[f]}).getCenter().toArray()}})}}
+ h.addSource(a.id,{type:"geojson",data:fc});h.addSource(a.id+"-n",{type:"geojson",data:{type:"FeatureCollection",features:n}});const idari=a.id.endsWith("_siniri");
+ h.addLayer({id:a.id+"-alan",type:"fill",source:a.id,filter:["==",["geometry-type"],"Polygon"],paint:{"fill-color":renk,"fill-opacity":idari?.05:.3}});
+ h.addLayer({id:a.id+"-cizgi",type:"line",source:a.id,filter:["!=",["geometry-type"],"Point"],paint:{"line-color":renk,"line-width":["interpolate",["linear"],["zoom"],8,1.4,15,3.5]}});
+ h.addLayer({id:a.id+"-nokta",type:"circle",source:a.id+"-n",paint:{"circle-color":renk,"circle-radius":["interpolate",["linear"],["zoom"],8,3.5,15,8],"circle-stroke-color":"#fff","circle-stroke-width":1.2}});
+ const b=sinir(fc);if(!b.isEmpty())h.fitBounds(b,{padding:bosluk(),maxZoom:14,duration:matchMedia("(prefers-reduced-motion:reduce)").matches?0:700})}
+ catch(e){kapat(a.id);durum("“"+a.ad+"” açılamadı.",1);console.error(e)}}
+function kapat(id){for(const s of ["-alan","-cizgi","-nokta"])if(h.getLayer(id+s))h.removeLayer(id+s);for(const s of ["","-n"])if(h.getSource(id+s))h.removeSource(id+s);acik.delete(id);ciz();liste()}
+function liste(){$("acikKutu").hidden=!acik.size;$("acik").replaceChildren(...[...acik.values()].map(a=>{const d=el("div","acik"),r=el("span","renk"),x=el("button","","×");r.style.background=a.renk;x.type="button";x.setAttribute("aria-label",a.ad+" katmanını kapat");x.onclick=()=>kapat(a.id);const ad=el("span","",a.ad);ad.append(el("small","",(a.kaynak==="OpenStreetMap"?"OpenStreetMap":"Sakarya Büyükşehir Belediyesi")+(a.tarih?", "+a.tarih:"")+(a.not?". "+a.not:"")));d.append(r,ad,x);return d}))}
+h.on("click",e=>{if(!$("b2").hidden){yerKoy(e.lngLat);return}const k=[...acik.keys()].flatMap(i=>[i+"-nokta",i+"-cizgi",i+"-alan"]).filter(i=>h.getLayer(i)),p=e.point,f=k.length&&h.queryRenderedFeatures([[p.x-5,p.y-5],[p.x+5,p.y+5]],{layers:k})[0];if(!f)return;
+ const a=acik.get(f.layer.id.replace(/-(nokta|cizgi|alan)$/,"")),d=el("div");d.append(el("strong","",f.properties.ad||"Adı kayıtlı değil"),el("div","soluk",a.ad+(f.properties.yer?" · "+f.properties.yer:"")));new maplibregl.Popup().setLngLat(e.lngLat).setDOMContent(d).addTo(h)});
+
+async function ilSec(p,ilk){for(const k of [...acik.keys()])kapat(k);son=null;il=p;$("il").value=p;$("adaylar").replaceChildren();$("tabloKutu").hidden=true;durum("");const i=iller.find(x=>x.plaka===p),k=i.kutu;h.fitBounds([[k[0],k[1]],[k[2],k[3]]],{padding:bosluk(),duration:ilk?0:700});try{localStorage.setItem("il",p)}catch{}kayitCiz()}
+fetch(KIP==="tarayici"?"veri/iller.json":"/iller").then(r=>r.json()).then(v=>{iller=v.sort((a,b)=>a.ad.localeCompare(b.ad,"tr"));$("il").replaceChildren(...iller.map(i=>{const o=el("option","",i.ad);o.value=i.plaka;return o}));let p;try{p=localStorage.getItem("il")}catch{}ilSec(iller.some(i=>i.plaka===p)?p:"54",1)}).catch(()=>durum("İl listesi açılamadı. Sayfayı yenile.",1));
+$("il").onchange=e=>ilSec(e.target.value);
+for(const n of [1,2])$("s"+n).onclick=()=>{for(const m of [1,2]){$("s"+m).setAttribute("aria-selected",m===n);$("b"+m).hidden=m!==n}h.getCanvas().style.cursor=n===2?"crosshair":""};
+// Sorun bildirme denemesi: kayıtlar yalnız bu tarayıcıda
+let kayit=[];try{kayit=JSON.parse(localStorage.getItem("basvuru")||"[]")}catch{}const noktalar=[];
+const sakla=()=>{try{localStorage.setItem("basvuru",JSON.stringify(kayit))}catch{}kayitCiz()};
+function uzak(a,b){const r=Math.PI/180,x=(b[0]-a[0])*r*Math.cos((a[1]+b[1])/2*r),y=(b[1]-a[1])*r;return Math.hypot(x,y)*6371000}
+function yerKoy(l){yer=[l.lng,l.lat];isaret?isaret.setLngLat(l):isaret=new maplibregl.Marker({color:"#c2410c"}).setLngLat(l).addTo(h);$("yerDurum").textContent="Yer seçildi. Değiştirmek için haritada başka yere tıkla."}
+function kayitCiz(){for(const m of noktalar.splice(0))m.remove();const K=kayit.filter(k=>k.il===il);$("kayitBaslik").hidden=!K.length;$("kayitBaslik").textContent="Bu ildeki deneme kayıtların ("+K.length+")";
+ $("kayitlar").replaceChildren(...K.map(k=>{const d=el("div","kutu"),x=el("button","","Sil");d.append(el("b","",k.konu+(k.adet>1?" ("+k.adet+" bildirim)":"")),el("div","",k.metin),el("small","",k.birim));x.type="button";x.onclick=()=>{kayit=kayit.filter(q=>q.id!==k.id);sakla()};const s=el("div");s.append(x);d.append(s);noktalar.push(new maplibregl.Marker({color:"#1d4ed8",scale:.8}).setLngLat(k.yer).addTo(h));return d}))}
+let bNo=0;$("incele").onclick=async()=>{const t=$("metin").value.trim(),S=$("bSonuc");if(t.length<5){S.textContent="Sorunu birkaç sözcükle yaz.";return}if(!yer){S.textContent="Önce haritada yeri göster.";return}
+ const y=yer,no=++bNo,yakin=kayit.map(k=>({...k,u:uzak(y,k.yer)})).filter(k=>k.u<=100);S.textContent=modelHazir?"Bakılıyor…":bekliyor();
+ try{const v=await iste("basvuru",{metin:t,yakin:yakin.map(k=>({id:k.id,metin:k.metin}))});if(no!==bNo)return;S.replaceChildren();
+ const bitir=m=>{$("metin").value="";yer=null;isaret?.remove();isaret=null;$("yerDurum").textContent="Yeri göstermek için haritaya tıkla.";S.textContent=m};
+ for(const b of v.benzer.slice(0,2)){const k=yakin.find(q=>q.id===b.id),d=el("div","kutu"),e=el("button","","Evet, aynı sorun");d.append(el("b","","Bu zaten bildirilmiş olabilir ("+Math.round(k.u)+" m ötede)"),el("div","",k.metin));e.type="button";e.onclick=()=>{kayit.find(q=>q.id===k.id).adet++;sakla();bitir("Var olan kayda eklendi.")};const s=el("div");s.append(e);d.append(s);S.append(d)}
+ S.append(el("p","soluk",v.emin?"Önerilen konu. Yanlışsa diğerini seç:":"Konudan emin değilim, en yakınlar:"));
+ for(const k of v.konular){const d=el("div","kutu"),e=el("button","","Bu konuyla kaydet");d.append(el("b","",k.ad),el("small","","Olası birim: "+k.birim));e.type="button";e.onclick=()=>{kayit.push({id:Date.now().toString(36),il,metin:t,yer:y,konu:k.ad,birim:k.birim,adet:1});sakla();bitir("Deneme kaydı eklendi. Hiçbir kuruma gönderilmedi.")};const s=el("div");s.append(e);d.append(s);S.append(d)}
+ S.append(el("p","soluk","Görev paylaşımı belediyeye göre değişir."))}catch(e){if(no===bNo)S.textContent=hata(e,"İnceleme")}};
+</script></body></html>

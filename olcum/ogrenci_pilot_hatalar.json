@@ -1,0 +1,2787 @@
+{
+ "harfli": {
+  "var": [
+   [
+    "çocuğumu yazdıracağım okul",
+    [
+     "okul"
+    ],
+    [
+     "anaokulu",
+     "okul",
+     "egitim_md"
+    ],
+    true
+   ],
+   [
+    "acil servis lazım",
+    [
+     "hastane"
+    ],
+    [
+     "itfaiye",
+     "akaryakit",
+     "eczane"
+    ],
+    true
+   ],
+   [
+    "dişim ağrıyor",
+    [
+     "dis_hekimi"
+    ],
+    [
+     "akarsu",
+     "zirve",
+     "baz"
+    ],
+    false
+   ],
+   [
+    "hırsızlık bildirmem lazım",
+    [
+     "polis"
+    ],
+    [
+     "cop",
+     "tapu",
+     "kuyumcu"
+    ],
+    true
+   ],
+   [
+    "kaymakamlık ve valilik",
+    [
+     "belediye"
+    ],
+    [
+     "kaymakamlik",
+     "konsolosluk",
+     "muhtarlik"
+    ],
+    true
+   ],
+   [
+    "araç satışı için noter",
+    [
+     "noter"
+    ],
+    [
+     "arac_kiralama",
+     "oto_servis",
+     "akaryakit"
+    ],
+    true
+   ],
+   [
+    "hesap açtırmaya gideceğim",
+    [
+     "banka"
+    ],
+    [
+     "banka",
+     "postane",
+     "vergi"
+    ],
+    false
+   ],
+   [
+    "para çekmem lazım",
+    [
+     "atm"
+    ],
+    [
+     "piknik",
+     "otopark",
+     "pazar"
+    ],
+    true
+   ],
+   [
+    "kitap ödünç almak istiyorum",
+    [
+     "kutuphane"
+    ],
+    [
+     "kitapci",
+     "kutuphane",
+     "noter"
+    ],
+    true
+   ],
+   [
+    "tabloları görebileceğim yer",
+    [
+     "muze"
+    ],
+    [
+     "manzara",
+     "magara",
+     "tunel"
+    ],
+    true
+   ],
+   [
+    "eski kale ve surlar",
+    [
+     "tarihi"
+    ],
+    [
+     "selale",
+     "magara",
+     "akarsu"
+    ],
+    true
+   ],
+   [
+    "namaz kılacağım",
+    [
+     "cami"
+    ],
+    [
+     "zirve",
+     "tunel",
+     "kuyumcu"
+    ],
+    false
+   ],
+   [
+    "kabristan",
+    [
+     "mezarlik"
+    ],
+    [
+     "zirve",
+     "magara",
+     "cami"
+    ],
+    false
+   ],
+   [
+    "yürüyüş yapmak için yeşil alan",
+    [
+     "park"
+    ],
+    [
+     "parkur",
+     "park",
+     "piknik"
+    ],
+    true
+   ],
+   [
+    "mangal yakabileceğim yer",
+    [
+     "piknik"
+    ],
+    [
+     "marina",
+     "manzara",
+     "havalimani"
+    ],
+    true
+   ],
+   [
+    "çadır kurabileceğim yer",
+    [
+     "kamp"
+    ],
+    [
+     "toplanma",
+     "piknik",
+     "kamp"
+    ],
+    true
+   ],
+   [
+    "denize gireceğiz",
+    [
+     "plaj"
+    ],
+    [
+     "plaj",
+     "marina",
+     "iskele"
+    ],
+    false
+   ],
+   [
+    "akşam yemeği nerede yenir",
+    [
+     "restoran"
+    ],
+    [
+     "halk_ekmek",
+     "kafe",
+     "firin"
+    ],
+    true
+   ],
+   [
+    "süt yumurta alacağım",
+    [
+     "market"
+    ],
+    [
+     "firin",
+     "market",
+     "halk_ekmek"
+    ],
+    true
+   ],
+   [
+    "arabam bozuldu tamirci",
+    [
+     "oto_servis"
+    ],
+    [
+     "oto_yikama",
+     "otogar",
+     "oto_servis"
+    ],
+    true
+   ],
+   [
+    "plastik ve cam atık kutusu",
+    [
+     "geri_donusum"
+    ],
+    [
+     "cop",
+     "geri_donusum",
+     "aritma"
+    ],
+    true
+   ],
+   [
+    "şehirlerarası otobüs bileti",
+    [
+     "otogar"
+    ],
+    [
+     "otobus_duragi",
+     "metro",
+     "taksi"
+    ],
+    false
+   ],
+   [
+    "gar",
+    [
+     "tren_istasyonu"
+    ],
+    [
+     "otogar",
+     "havalimani",
+     "tren_istasyonu"
+    ],
+    true
+   ],
+   [
+    "karşıya geçmek için çizgili yol",
+    [
+     "yaya_gecidi"
+    ],
+    [
+     "otoyol",
+     "yaya_gecidi",
+     "bisiklet_yolu"
+    ],
+    false
+   ],
+   [
+    "kırmızı ışık",
+    [
+     "trafik_isigi"
+    ],
+    [
+     "sokak_lambasi",
+     "fener",
+     "trafik_isigi"
+    ],
+    false
+   ],
+   [
+    "büyük cadde ve anayol",
+    [
+     "otoyol"
+    ],
+    [
+     "yaya_yolu",
+     "otoyol",
+     "buyuksehir_yol"
+    ],
+    true
+   ],
+   [
+    "dağ altından geçen yol",
+    [
+     "tunel"
+    ],
+    [
+     "otoyol",
+     "akarsu",
+     "zirve"
+    ],
+    false
+   ],
+   [
+    "nehir",
+    [
+     "akarsu"
+    ],
+    [
+     "selale",
+     "akarsu",
+     "tunel"
+    ],
+    true
+   ],
+   [
+    "kuş gözlemi yapılacak bataklıklar",
+    [
+     "sulak"
+    ],
+    [
+     "hayvanat",
+     "barinak",
+     "sulak"
+    ],
+    true
+   ],
+   [
+    "düşen su",
+    [
+     "selale"
+    ],
+    [
+     "gol",
+     "akarsu",
+     "su_deposu"
+    ],
+    true
+   ],
+   [
+    "ekili tarlalar",
+    [
+     "tarim"
+    ],
+    [
+     "akarsu",
+     "selale",
+     "orman"
+    ],
+    false
+   ],
+   [
+    "kablolu araç ile dağa çıkmak",
+    [
+     "teleferik"
+    ],
+    [
+     "bisiklet_yolu",
+     "otoyol",
+     "arac_kiralama"
+    ],
+    false
+   ],
+   [
+    "kaplıca",
+    [
+     "kaplica"
+    ],
+    [
+     "selale",
+     "plaj",
+     "kaplica"
+    ],
+    true
+   ],
+   [
+    "rüzgar gülü",
+    [
+     "ruzgar"
+    ],
+    [
+     "zirve",
+     "ruzgar",
+     "tunel"
+    ],
+    false
+   ],
+   [
+    "yangın vanası",
+    [
+     "hidrant"
+    ],
+    [
+     "itfaiye",
+     "hidrant",
+     "su_deposu"
+    ],
+    true
+   ],
+   [
+    "defter kalem",
+    [
+     "kitapci"
+    ],
+    [
+     "su_deposu",
+     "kitapci",
+     "cop"
+    ],
+    true
+   ],
+   [
+    "mont alacağım",
+    [
+     "giyim"
+    ],
+    [
+     "maden",
+     "yapi_market",
+     "manzara"
+    ],
+    false
+   ],
+   [
+    "vida ve boya alacağım",
+    [
+     "yapi_market"
+    ],
+    [
+     "mobilya",
+     "kuyumcu",
+     "optik"
+    ],
+    true
+   ],
+   [
+    "mahalle sınırları",
+    [
+     "mahalle_siniri"
+    ],
+    [
+     "mahalle_siniri",
+     "muhtarlik",
+     "konut"
+    ],
+    false
+   ],
+   [
+    "en yakın ilkokul nerde",
+    [
+     "okul"
+    ],
+    [
+     "okul",
+     "anaokulu",
+     "egitim_md"
+    ],
+    false
+   ]
+  ],
+  "yok": [
+   [
+    "sel baskın risk bölgeleri",
+    "Afet Toplanma Alanları",
+    0.42,
+    0.38
+   ],
+   [
+    "metrekare fiyatları",
+    "Yapı Market ve Nalburlar",
+    0.42,
+    0.36
+   ],
+   [
+    "otobüs ne zaman gelir",
+    "Otobüs Durakları",
+    0.52,
+    0.48
+   ],
+   [
+    "yemek tarifi",
+    "Restoranlar ve Lokantalar",
+    0.46,
+    0.43
+   ],
+   [
+    "pazar günü açık olan eczane listesi",
+    "Eczaneler",
+    0.51,
+    0.47
+   ],
+   [
+    "fay hattı",
+    "Demiryolu Hatları",
+    0.43,
+    0.4
+   ],
+   [
+    "okulların başarı sıralaması",
+    "Okullar",
+    0.45,
+    0.39
+   ],
+   [
+    "en iyi doktor hangisi",
+    "Diş Hekimleri",
+    0.45,
+    0.4
+   ],
+   [
+    "toprak yapısı",
+    "Maden ve Taş Ocakları",
+    0.44,
+    0.41
+   ],
+   [
+    "orman yangını riski",
+    "Orman Alanları",
+    0.43,
+    0.4
+   ],
+   [
+    "bölgenin tarihi",
+    "İlçe Sınırları",
+    0.44,
+    0.4
+   ],
+   [
+    "şehrin kuruluş hikâyesi",
+    "Belediye ve Hükümet Binaları",
+    0.42,
+    0.38
+   ],
+   [
+    "kuş bakışı 3d bina",
+    "Hayvan Barınakları",
+    0.44,
+    0.39
+   ],
+   [
+    "belediye başkanı kim",
+    "Muhtarlıklar",
+    0.44,
+    0.38
+   ],
+   [
+    "sandık yerim",
+    "Belediye ve Hükümet Binaları",
+    0.4,
+    0.37
+   ],
+   [
+    "vergi dairesi çalışma saatleri",
+    "Vergi Daireleri",
+    0.47,
+    0.38
+   ],
+   [
+    "uçak bileti fiyatı",
+    "Havalimanları",
+    0.48,
+    0.45
+   ],
+   [
+    "en ucuz otel fiyatı",
+    "Oteller ve Konaklama",
+    0.47,
+    0.38
+   ],
+   [
+    "metro hattı projesi",
+    "Metro ve Tramvay İstasyonları",
+    0.44,
+    0.35
+   ]
+  ],
+  "konu": [
+   [
+    "Parkın yanındaki direkler sönük, kadınlar geceleri korkuyor.",
+    [
+     "aydinlatma"
+    ],
+    [
+     "park_bakim",
+     "otopark_isgal",
+     "temizlik"
+    ]
+   ],
+   [
+    "Kazı yapılan yer düzgün kapatılmadı, asfalt göçmüş durumda.",
+    [
+     "yol_cukur"
+    ],
+    [
+     "otopark_isgal",
+     "yol_cukur",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Kaldırım taşları sökülmüş, yaşlı komşumuz takılıp düştü.",
+    [
+     "kaldirim"
+    ],
+    [
+     "mezarlik_hizmet",
+     "cop",
+     "moloz"
+    ]
+   ],
+   [
+    "Pazar yerinden sonra yer pislik içinde kalıyor, yıkama yapılmıyor.",
+    [
+     "temizlik"
+    ],
+    [
+     "isgal",
+     "temizlik",
+     "cop"
+    ]
+   ],
+   [
+    "Park çevresinde sigara izmariti ve plastik şişe dolu, temizlik istiyoruz.",
+    [
+     "temizlik"
+    ],
+    [
+     "park_bakim",
+     "otopark_isgal",
+     "cop"
+    ]
+   ],
+   [
+    "Biri boş arsaya moloz dökmüş, her gün kamyon geliyor.",
+    [
+     "moloz"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "moloz"
+    ]
+   ],
+   [
+    "Dere yatağına hafriyat toprak dökülüyor, gece ben gördük.",
+    [
+     "moloz"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Rögar tıkandı, sokağa pis su taşıyor.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Binamızın önünde kanalizasyon kokusu geliyor, pis su akıyor.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "su_ariza",
+     "kanalizasyon",
+     "su_baskin"
+    ]
+   ],
+   [
+    "Mazgal değil rögar kapağı çukur kalmış, içinden pis koku çıkıyor.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "temizlik"
+    ]
+   ],
+   [
+    "Ana boru patlamış, yol su içinde.",
+    [
+     "su_ariza"
+    ],
+    [
+     "su_baskin",
+     "su_ariza",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Kocaman bir ağaç dalı evimizin camına deyiyor, budanması lazım.",
+    [
+     "agac"
+    ],
+    [
+     "kacak_yapi",
+     "agac",
+     "mezarlik_hizmet"
+    ]
+   ],
+   [
+    "Fırtınada ağaç devrildi yolu kapattı.",
+    [
+     "agac"
+    ],
+    [
+     "yol_cukur",
+     "agac",
+     "kar"
+    ]
+   ],
+   [
+    "Parktaki kuru ağaç her an düşebilir.",
+    [
+     "agac"
+    ],
+    [
+     "park_bakim",
+     "otopark_isgal",
+     "agac"
+    ]
+   ],
+   [
+    "Parkta banklar sökülmüş, çimler bakımsız.",
+    [
+     "park_bakim"
+    ],
+    [
+     "otopark_isgal",
+     "park_bakim",
+     "temizlik"
+    ]
+   ],
+   [
+    "Apartman çevresinde fareler çoğaldı.",
+    [
+     "hasere"
+    ],
+    [
+     "kacak_yapi",
+     "cop",
+     "temizlik"
+    ]
+   ],
+   [
+    "Dere kenarında sivrisinekten oturulmuyor, ilaçlama yapılsın.",
+    [
+     "hasere"
+    ],
+    [
+     "su_baskin",
+     "su_ariza",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Bodrumda hamam böceği istilası var, belediye ilaçlama yapar mı.",
+    [
+     "hasere"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "hasere"
+    ]
+   ],
+   [
+    "Alt katımızdaki iş yeri gece 2ye kadar müzik yapıyor.",
+    [
+     "gurultu"
+    ],
+    [
+     "isgal",
+     "dilencilik_guvenlik",
+     "toplu_tasima"
+    ]
+   ],
+   [
+    "Üst komşunun tadilatı sabah 7de başlıyor, rahatsız oluyoruz.",
+    [
+     "gurultu"
+    ],
+    [
+     "kacak_yapi",
+     "cop",
+     "isgal"
+    ]
+   ],
+   [
+    "Bar sabaha kadar yüksek sesle çalışıyor.",
+    [
+     "gurultu"
+    ],
+    [
+     "toplu_tasima",
+     "isgal",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Fabrikadan her akşam siyah duman çıkıyor.",
+    [
+     "koku_hava"
+    ],
+    [
+     "moloz",
+     "cop",
+     "isgal"
+    ]
+   ],
+   [
+    "Çöp yakıldığı için tüm mahalle dumanlı, nefes alamıyoruz.",
+    [
+     "koku_hava"
+    ],
+    [
+     "cop",
+     "temizlik",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Arıtma tesisinden ağır koku yayılıyor.",
+    [
+     "koku_hava"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "koku_hava"
+    ]
+   ],
+   [
+    "Dur levhası devrilmiş, yerde duruyor.",
+    [
+     "trafik_isareti"
+    ],
+    [
+     "moloz",
+     "cop",
+     "isgal"
+    ]
+   ],
+   [
+    "Yaya geçidi çizgileri silinmiş, boyanması lazım.",
+    [
+     "trafik_isareti"
+    ],
+    [
+     "yol_cukur",
+     "trafik_isareti",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Durakta çatı yok, yağmurda ıslanıyoruz.",
+    [
+     "toplu_tasima"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Yan arsada izinsiz kat çıkılıyor.",
+    [
+     "kacak_yapi"
+    ],
+    [
+     "trafik_isareti",
+     "kaldirim",
+     "yol_cukur"
+    ]
+   ],
+   [
+    "Manav terazide hile yapıyor, etiket fiyatının üstünde istiyor.",
+    [
+     "isyeri_denetim"
+    ],
+    [
+     "isgal",
+     "moloz",
+     "isyeri_denetim"
+    ]
+   ],
+   [
+    "Yollara tuz atılmamış, buz tutmuş kayıyoruz.",
+    [
+     "kar"
+    ],
+    [
+     "yol_cukur",
+     "kanalizasyon",
+     "su_baskin"
+    ]
+   ],
+   [
+    "Kar yağdı sokak kapalı, kar küreği gelmedi.",
+    [
+     "kar"
+    ],
+    [
+     "temizlik",
+     "kaldirim",
+     "otopark_isgal"
+    ]
+   ],
+   [
+    "Buzlanan kaldırımda bir komşu düştü, tuz dökülmeli.",
+    [
+     "kar"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Gece parkta gurup toplanıp kavga ediyor, zabita gelsin.",
+    [
+     "dilencilik_guvenlik"
+    ],
+    [
+     "otopark_isgal",
+     "park_bakim",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Mahallede sürekli hırsızlık oluyor, devriye istiyoruz.",
+    [
+     "dilencilik_guvenlik"
+    ],
+    [
+     "cop",
+     "isgal",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Tadilat artığı çuvallar sokakta haftalardır duruyor.",
+    [
+     "moloz"
+    ],
+    [
+     "temizlik",
+     "isgal",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Dere gibi pis su akıyor, kanal patlamış galiba.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "su_baskin",
+     "su_ariza",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Arı kovanı apartmana yerleşmiş, arı var.",
+    [
+     "hayvan"
+    ],
+    [
+     "kacak_yapi",
+     "cop",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Düğün salonu sabaha kadar davul zurna çalıyor.",
+    [
+     "gurultu"
+    ],
+    [
+     "isgal",
+     "gurultu",
+     "kacak_yapi"
+    ]
+   ],
+   [
+    "Soba yakan komşulardan zehirli duman gelip evi dolduruyor.",
+    [
+     "koku_hava"
+    ],
+    [
+     "cop",
+     "su_baskin",
+     "kacak_yapi"
+    ]
+   ],
+   [
+    "Okul önünde hız kesici ve levha yok, çok hızlı geçiyorlar.",
+    [
+     "trafik_isareti"
+    ],
+    [
+     "toplu_tasima",
+     "trafik_isareti",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Çatıda kaçak kat yapılıyor, gece sabaha kadar çalışıyorlar.",
+    [
+     "kacak_yapi"
+    ],
+    [
+     "isgal",
+     "cop",
+     "moloz"
+    ]
+   ],
+   [
+    "Otobüs durağı önündeki kar yığını yolu daraltıyor.",
+    [
+     "kar"
+    ],
+    [
+     "yol_cukur",
+     "toplu_tasima",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Cami önündeki çöp ve yaprak kalabalığı temizlenmedi.",
+    [
+     "temizlik"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "mezarlik_hizmet"
+    ]
+   ],
+   [
+    "Terk edilmiş evde fare ve yılan görüldü.",
+    [
+     "hasere"
+    ],
+    [
+     "kacak_yapi",
+     "hasere",
+     "mezarlik_hizmet"
+    ]
+   ],
+   [
+    "Parktaki aydınlatma direğinin kabloları ortada, akım riski var.",
+    [
+     "aydinlatma"
+    ],
+    [
+     "otopark_isgal",
+     "park_bakim",
+     "aydinlatma"
+    ]
+   ],
+   [
+    "Deniz kenarında plajda çöp yığılmış.",
+    [
+     "temizlik"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "cop"
+    ]
+   ],
+   [
+    "Yola uzanan dal tır ve otobüsleri engelliyor.",
+    [
+     "agac"
+    ],
+    [
+     "yol_cukur",
+     "toplu_tasima",
+     "kaldirim"
+    ]
+   ]
+  ],
+  "cift": [
+   [
+    "Evimin önünde büyük bir çukur var.",
+    "Asfaltta çukur oluşmuş, araç geçerken sallanıyor.",
+    true
+   ],
+   [
+    "Rögar tıkanmış pis su akıyor.",
+    "Kanalizasyon taştı, sokak kokuyor.",
+    true
+   ],
+   [
+    "Suyumuz kesik, sabahtan beri yok.",
+    "Mahallede su gelmiyor, ne zaman gelecek?",
+    true
+   ],
+   [
+    "Kaldırım taşları kırık, düştüm.",
+    "Yaya kaldırımı bozuk, yaşlı komşu takıldı.",
+    true
+   ],
+   [
+    "Kavşakta ışık çalışmıyor.",
+    "Trafik lambası söndü, araçlar birbirine giriyor.",
+    true
+   ],
+   [
+    "Dur levhası yerde yatıyor.",
+    "Kavşakta dur işareti devrilmiş.",
+    true
+   ],
+   [
+    "Kaçak kat çıkılıyor yan arsada.",
+    "Izinsiz inşaat gece gündüz devam ediyor, ruhsat yok.",
+    true
+   ],
+   [
+    "Seyyar satıcılar kaldırımı kapatmış.",
+    "Kaldırımda tezgah açılmış yaya geçemiyor.",
+    true
+   ],
+   [
+    "Bar gece sabaha kadar çok ses yapıyor.",
+    "Gece 3 e kadar müzik sesinden uyuyamıyoruz.",
+    true
+   ],
+   [
+    "Fabrika siyah duman çıkarıyor.",
+    "Çok kötü iş yeri dumanı var, nefes alamıyoruz.",
+    true
+   ],
+   [
+    "Yollar buz tutmuş, kayıyoruz.",
+    "Buzlanma var tuz atılmadı.",
+    true
+   ],
+   [
+    "Durakta çatı yok yağmur yiyoruz.",
+    "Otobüs durağında sığınak yok, ıslanıyoruz.",
+    true
+   ],
+   [
+    "Yaya geçidinin boyası silinmiş.",
+    "Zebra çizgileri görünmüyor, boyansın.",
+    true
+   ],
+   [
+    "Mahallede fare çok oldu.",
+    "Fare istilası var, ilaçlama lazım.",
+    true
+   ],
+   [
+    "Ağaç dalı kablolara değiyor.",
+    "Elektrik kablosuna değen dal budanmalı.",
+    true
+   ],
+   [
+    "Çöp kamyonu uğramadı 4 gündür.",
+    "Çöp toplanmıyor haftadır, kokuyor.",
+    true
+   ],
+   [
+    "Rampa yok, tekerlekli sandalye ile giremiyorum.",
+    "Engelli rampası bulunmuyor bina önünde.",
+    true
+   ],
+   [
+    "Dilenciler kavşakta rahatsız ediyor.",
+    "Işıkta çocuklarla para isteyenler araç camına vuruyor.",
+    true
+   ],
+   [
+    "Alt geçit karanlık.",
+    "Geçitte lamba yok, geceleri korkunç.",
+    true
+   ],
+   [
+    "Rögar kapağı açık tehlikeli.",
+    "Yolda kapaksız rögar var, biri düşecek.",
+    true
+   ],
+   [
+    "Bar gürültüsü rahatsız ediyor.",
+    "Fabrika dumanı koku yapıyor.",
+    false
+   ],
+   [
+    "Otobüs durağında çatı yok.",
+    "Otobüs seferi seyrek.",
+    false
+   ],
+   [
+    "Kar yağdı yol kapalı.",
+    "Yollar buz tutmuş tuz yok.",
+    false
+   ],
+   [
+    "Evde bakım istiyorum yaşlı annem.",
+    "Fakirim kira yardımı nasıl alınır.",
+    false
+   ],
+   [
+    "Restoran kirli denetim yapın.",
+    "Bakkal fiyat farkı yapıyor, etiket yok.",
+    false
+   ],
+   [
+    "Rampa yok.",
+    "Kaldırım çok dar.",
+    false
+   ],
+   [
+    "Çöp kutusu kırık.",
+    "Çöp kutusu dolu taşıyor.",
+    false
+   ],
+   [
+    "Garaj önüne park edilmiş.",
+    "Engelli yerine park edilmiş.",
+    false
+   ],
+   [
+    "Yol çukur çizgiler silik.",
+    "Yol ortası çukur, asfalt döküntü.",
+    false
+   ],
+   [
+    "Bodrumu su bastı yağmurdan.",
+    "Bodrumda boru patlamış su bastı.",
+    false
+   ],
+   [
+    "Zabita seyyar satıcıyı kaldırsın.",
+    "Kafe masaları yolu kapatmış.",
+    false
+   ],
+   [
+    "Mezarlıkta çeşme bozuk.",
+    "Mezarlıkta cenaze arabası yok.",
+    false
+   ],
+   [
+    "Park temizlik yapılmamış, çöp dolu.",
+    "Parktaki salıncak kırık.",
+    false
+   ],
+   [
+    "Üst kat tadilat sesi.",
+    "Alt kat iş yeri gece sesi.",
+    false
+   ]
+  ]
+ },
+ "harfsiz": {
+  "var": [
+   [
+    "fakulte ve kampus",
+    [
+     "universite"
+    ],
+    [
+     "kamp",
+     "piknik",
+     "kaplica"
+    ],
+    true
+   ],
+   [
+    "acil servis lazim",
+    [
+     "hastane"
+    ],
+    [
+     "itfaiye",
+     "akaryakit",
+     "eczane"
+    ],
+    true
+   ],
+   [
+    "disim agriyor",
+    [
+     "dis_hekimi"
+    ],
+    [
+     "akarsu",
+     "zirve",
+     "magara"
+    ],
+    false
+   ],
+   [
+    "kedimi asilatmam gerek",
+    [
+     "veteriner"
+    ],
+    [
+     "kuafor",
+     "cop",
+     "veteriner"
+    ],
+    false
+   ],
+   [
+    "hirsizlik bildirmem lazim",
+    [
+     "polis"
+    ],
+    [
+     "itfaiye",
+     "akaryakit",
+     "hidrant"
+    ],
+    false
+   ],
+   [
+    "kaymakamlik ve valilik",
+    [
+     "belediye"
+    ],
+    [
+     "kaymakamlik",
+     "konsolosluk",
+     "muhtarlik"
+    ],
+    true
+   ],
+   [
+    "arac satisi icin noter",
+    [
+     "noter"
+    ],
+    [
+     "arac_kiralama",
+     "akaryakit",
+     "oto_servis"
+    ],
+    true
+   ],
+   [
+    "hesap actirmaya gidecegim",
+    [
+     "banka"
+    ],
+    [
+     "postane",
+     "vergi",
+     "banka"
+    ],
+    false
+   ],
+   [
+    "para cekmem lazim",
+    [
+     "atm"
+    ],
+    [
+     "piknik",
+     "cesme",
+     "pazar"
+    ],
+    false
+   ],
+   [
+    "kitap odunc almak istiyorum",
+    [
+     "kutuphane"
+    ],
+    [
+     "kitapci",
+     "kutuphane",
+     "postane"
+    ],
+    true
+   ],
+   [
+    "tablolari gorebilecegim yer",
+    [
+     "muze"
+    ],
+    [
+     "toplanma",
+     "piknik",
+     "manzara"
+    ],
+    true
+   ],
+   [
+    "eski kale ve surlar",
+    [
+     "tarihi"
+    ],
+    [
+     "selale",
+     "magara",
+     "akarsu"
+    ],
+    true
+   ],
+   [
+    "namaz kilacagim",
+    [
+     "cami"
+    ],
+    [
+     "zirve",
+     "kuafor",
+     "kuyumcu"
+    ],
+    false
+   ],
+   [
+    "kabristan",
+    [
+     "mezarlik"
+    ],
+    [
+     "zirve",
+     "magara",
+     "cami"
+    ],
+    false
+   ],
+   [
+    "yuruyus yapmak icin yesil alan",
+    [
+     "park"
+    ],
+    [
+     "sanayi",
+     "piknik",
+     "park"
+    ],
+    true
+   ],
+   [
+    "mangal yakabilecegim yer",
+    [
+     "piknik"
+    ],
+    [
+     "manzara",
+     "magara",
+     "toplanma"
+    ],
+    true
+   ],
+   [
+    "cadir kurabilecegim yer",
+    [
+     "kamp"
+    ],
+    [
+     "piknik",
+     "kultur",
+     "toplanma"
+    ],
+    true
+   ],
+   [
+    "denize girecegiz",
+    [
+     "plaj"
+    ],
+    [
+     "plaj",
+     "selale",
+     "marina"
+    ],
+    false
+   ],
+   [
+    "aksam yemegi nerede yenir",
+    [
+     "restoran"
+    ],
+    [
+     "akaryakit",
+     "cesme",
+     "geri_donusum"
+    ],
+    false
+   ],
+   [
+    "sut yumurta alacagim",
+    [
+     "market"
+    ],
+    [
+     "su_deposu",
+     "sulak",
+     "aritma"
+    ],
+    true
+   ],
+   [
+    "sac kestirmek istiyorum",
+    [
+     "kuafor"
+    ],
+    [
+     "cop",
+     "geri_donusum",
+     "oto_yikama"
+    ],
+    false
+   ],
+   [
+    "arabam bozuldu tamirci",
+    [
+     "oto_servis"
+    ],
+    [
+     "oto_yikama",
+     "otogar",
+     "oto_servis"
+    ],
+    true
+   ],
+   [
+    "plastik ve cam atik kutusu",
+    [
+     "geri_donusum"
+    ],
+    [
+     "cop",
+     "geri_donusum",
+     "aritma"
+    ],
+    true
+   ],
+   [
+    "sehirlerarasi otobus bileti",
+    [
+     "otogar"
+    ],
+    [
+     "metro",
+     "otobus_duragi",
+     "tren_istasyonu"
+    ],
+    true
+   ],
+   [
+    "gar",
+    [
+     "tren_istasyonu"
+    ],
+    [
+     "otogar",
+     "havalimani",
+     "tren_istasyonu"
+    ],
+    true
+   ],
+   [
+    "yuruyus yolu ve yaya kaldirimi",
+    [
+     "yaya_yolu"
+    ],
+    [
+     "otoyol",
+     "yaya_yolu",
+     "yaya_gecidi"
+    ],
+    true
+   ],
+   [
+    "karsiya gecmek icin cizgili yol",
+    [
+     "yaya_gecidi"
+    ],
+    [
+     "bisiklet_yolu",
+     "yaya_gecidi",
+     "otoyol"
+    ],
+    false
+   ],
+   [
+    "kirmizi isik",
+    [
+     "trafik_isigi"
+    ],
+    [
+     "zirve",
+     "tunel",
+     "maden"
+    ],
+    false
+   ],
+   [
+    "buyuk cadde ve anayol",
+    [
+     "otoyol"
+    ],
+    [
+     "yaya_yolu",
+     "buyuksehir_yol",
+     "otoyol"
+    ],
+    true
+   ],
+   [
+    "kopru",
+    [
+     "kopru"
+    ],
+    [
+     "zirve",
+     "bar",
+     "kuafor"
+    ],
+    false
+   ],
+   [
+    "dag altindan gecen yol",
+    [
+     "tunel"
+    ],
+    [
+     "otoyol",
+     "zirve",
+     "manzara"
+    ],
+    false
+   ],
+   [
+    "nehir",
+    [
+     "akarsu"
+    ],
+    [
+     "selale",
+     "akarsu",
+     "tunel"
+    ],
+    true
+   ],
+   [
+    "balik tutacagim golet",
+    [
+     "gol"
+    ],
+    [
+     "tunel",
+     "zirve",
+     "otogar"
+    ],
+    false
+   ],
+   [
+    "kus gozlemi yapilacak batakliklar",
+    [
+     "sulak"
+    ],
+    [
+     "cesme",
+     "su_deposu",
+     "halk_ekmek"
+    ],
+    false
+   ],
+   [
+    "dusen su",
+    [
+     "selale"
+    ],
+    [
+     "su_deposu",
+     "gol",
+     "baraj"
+    ],
+    true
+   ],
+   [
+    "ekili tarlalar",
+    [
+     "tarim"
+    ],
+    [
+     "akarsu",
+     "selale",
+     "orman"
+    ],
+    false
+   ],
+   [
+    "fabrikalar bolgesi",
+    [
+     "sanayi"
+    ],
+    [
+     "yapi_market",
+     "sanayi",
+     "market"
+    ],
+    true
+   ],
+   [
+    "kablolu arac ile daga cikmak",
+    [
+     "teleferik"
+    ],
+    [
+     "arac_kiralama",
+     "oto_yikama",
+     "taksi"
+    ],
+    true
+   ],
+   [
+    "kaplica",
+    [
+     "kaplica"
+    ],
+    [
+     "cami",
+     "kilise",
+     "magara"
+    ],
+    true
+   ],
+   [
+    "ruzgar gulu",
+    [
+     "ruzgar"
+    ],
+    [
+     "zirve",
+     "akarsu",
+     "tunel"
+    ],
+    false
+   ],
+   [
+    "yangin vanasi",
+    [
+     "hidrant"
+    ],
+    [
+     "itfaiye",
+     "hidrant",
+     "su_deposu"
+    ],
+    true
+   ],
+   [
+    "vize icin elcilik",
+    [
+     "konsolosluk"
+    ],
+    [
+     "maden",
+     "akaryakit",
+     "trafo"
+    ],
+    false
+   ],
+   [
+    "hayvanat bahcesi",
+    [
+     "hayvanat"
+    ],
+    [
+     "barinak",
+     "hayvanat",
+     "veteriner"
+    ],
+    true
+   ],
+   [
+    "kopek mamasi alacagim",
+    [
+     "petshop"
+    ],
+    [
+     "kuafor",
+     "kafe",
+     "halk_ekmek"
+    ],
+    false
+   ],
+   [
+    "defter kalem",
+    [
+     "kitapci"
+    ],
+    [
+     "su_deposu",
+     "kitapci",
+     "cop"
+    ],
+    true
+   ],
+   [
+    "mont alacagim",
+    [
+     "giyim"
+    ],
+    [
+     "toplanma",
+     "magara",
+     "manzara"
+    ],
+    false
+   ],
+   [
+    "vida ve boya alacagim",
+    [
+     "yapi_market"
+    ],
+    [
+     "kuyumcu",
+     "kultur",
+     "optik"
+    ],
+    true
+   ],
+   [
+    "altin almak istiyorum",
+    [
+     "kuyumcu"
+    ],
+    [
+     "kuyumcu",
+     "optik",
+     "arac_kiralama"
+    ],
+    false
+   ],
+   [
+    "gozluk camim kirildi",
+    [
+     "optik"
+    ],
+    [
+     "cami",
+     "muftuluk",
+     "kilise"
+    ],
+    true
+   ],
+   [
+    "gece eglenecek yer",
+    [
+     "bar"
+    ],
+    [
+     "manzara",
+     "piknik",
+     "bar"
+    ],
+    true
+   ],
+   [
+    "yasli bakim evi",
+    [
+     "sosyal_hizmet"
+    ],
+    [
+     "konut",
+     "dugun",
+     "belediye"
+    ],
+    true
+   ],
+   [
+    "mahalle sinirlari",
+    [
+     "mahalle_siniri"
+    ],
+    [
+     "mahalle_siniri",
+     "muhtarlik",
+     "konut"
+    ],
+    false
+   ],
+   [
+    "4 yasindaki kizim icin anasinifi",
+    [
+     "anaokulu"
+    ],
+    [
+     "anaokulu",
+     "kafe",
+     "konut"
+    ],
+    false
+   ],
+   [
+    "yuksekokul nerede",
+    [
+     "universite"
+    ],
+    [
+     "okul",
+     "kitapci",
+     "egitim_md"
+    ],
+    false
+   ],
+   [
+    "asi yaptirmak istiyorum",
+    [
+     "saglik_merkezi"
+    ],
+    [
+     "cop",
+     "geri_donusum",
+     "kuafor"
+    ],
+    false
+   ],
+   [
+    "ilac alacagim",
+    [
+     "eczane"
+    ],
+    [
+     "havalimani",
+     "akarsu",
+     "toplanma"
+    ],
+    false
+   ]
+  ],
+  "yok": [
+   [
+    "bu arsanin imar durumu",
+    "Orman Alanları",
+    0.42,
+    0.39
+   ],
+   [
+    "metrekare fiyatlari",
+    "Maden ve Taş Ocakları",
+    0.41,
+    0.38
+   ],
+   [
+    "mahallenin nufusu kac",
+    "Mahalle Sınırları",
+    0.41,
+    0.34
+   ],
+   [
+    "canli trafik yogunlugu",
+    "Otoyollar ve Ana Yollar",
+    0.48,
+    0.45
+   ],
+   [
+    "otobus ne zaman gelir",
+    "Otobüs Durakları",
+    0.52,
+    0.48
+   ],
+   [
+    "yemek tarifi",
+    "Restoranlar ve Lokantalar",
+    0.46,
+    0.43
+   ],
+   [
+    "pazar gunu acik olan eczane listesi",
+    "Eczaneler",
+    0.51,
+    0.46
+   ],
+   [
+    "okulların basari siralamasi",
+    "Okullar",
+    0.43,
+    0.3
+   ],
+   [
+    "en iyi doktor hangisi",
+    "Diş Hekimleri",
+    0.45,
+    0.4
+   ],
+   [
+    "toprak yapisi",
+    "Maden ve Taş Ocakları",
+    0.44,
+    0.39
+   ],
+   [
+    "orman yangini riski",
+    "Orman Alanları",
+    0.45,
+    0.39
+   ],
+   [
+    "kus bakisi 3d bina",
+    "Belediye Binaları",
+    0.42,
+    0.39
+   ],
+   [
+    "bina yaslari",
+    "Belediye Binaları",
+    0.47,
+    0.43
+   ],
+   [
+    "bina yukseklikleri",
+    "Belediye Binaları",
+    0.49,
+    0.46
+   ],
+   [
+    "gunes dogus saati",
+    "Güneş Enerjisi Santralleri",
+    0.42,
+    0.4
+   ],
+   [
+    "belediye baskani kim",
+    "Belediye Binaları",
+    0.42,
+    0.37
+   ],
+   [
+    "vergi dairesi calisma saatleri",
+    "Vergi Daireleri",
+    0.44,
+    0.36
+   ],
+   [
+    "en ucuz otel fiyati",
+    "Oteller ve Konaklama",
+    0.47,
+    0.38
+   ],
+   [
+    "metro hatti projesi",
+    "Metro ve Tramvay İstasyonları",
+    0.44,
+    0.35
+   ]
+  ],
+  "konu": [
+   [
+    "Parkin yanindaki direkler sonuk, kadinlar geceleri korkuyor.",
+    [
+     "aydinlatma"
+    ],
+    [
+     "park_bakim",
+     "otopark_isgal",
+     "temizlik"
+    ]
+   ],
+   [
+    "Kaldirim tasları sokulmus, yasli komsumuz takilip dustu.",
+    [
+     "kaldirim"
+    ],
+    [
+     "cop",
+     "moloz",
+     "isgal"
+    ]
+   ],
+   [
+    "Park cevresinde sigara izmariti ve plastik sise dolu, temizlik istiyoruz.",
+    [
+     "temizlik"
+    ],
+    [
+     "park_bakim",
+     "cop",
+     "otopark_isgal"
+    ]
+   ],
+   [
+    "Dere yatagina hafriyat toprak dokuluyor, gece ben gorduk.",
+    [
+     "moloz"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Rogar tikandi, sokaga pis su tasiyor.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Binamizin onunde kanalizasyon kokusu geliyor, pis su akiyor.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "su_ariza",
+     "kanalizasyon",
+     "su_baskin"
+    ]
+   ],
+   [
+    "Mazgal degil rogar kapagi cukur kalmis, icinden pis koku cikiyor.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "temizlik"
+    ]
+   ],
+   [
+    "Ana boru patlamis, yol su icinde.",
+    [
+     "su_ariza"
+    ],
+    [
+     "su_baskin",
+     "su_ariza",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Yagmurda mazgallar tikali oldugu icin sokak golet oldu.",
+    [
+     "su_baskin"
+    ],
+    [
+     "temizlik",
+     "kaldirim",
+     "cop"
+    ]
+   ],
+   [
+    "Alt gecit her yagista suyla doluyor, arabalar mahsur kaliyor.",
+    [
+     "su_baskin"
+    ],
+    [
+     "yol_cukur",
+     "su_baskin",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Kocaman bir agac dali evimizin camina deyiyor, budanmasi lazim.",
+    [
+     "agac"
+    ],
+    [
+     "mezarlik_hizmet",
+     "kacak_yapi",
+     "agac"
+    ]
+   ],
+   [
+    "Parktaki kuru agac her an dusebilir.",
+    [
+     "agac"
+    ],
+    [
+     "park_bakim",
+     "otopark_isgal",
+     "agac"
+    ]
+   ],
+   [
+    "Parkta banklar sokulmus, cimler bakimsiz.",
+    [
+     "park_bakim"
+    ],
+    [
+     "otopark_isgal",
+     "park_bakim",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Apartman cevresinde fareler cogaldi.",
+    [
+     "hasere"
+    ],
+    [
+     "kacak_yapi",
+     "cop",
+     "isgal"
+    ]
+   ],
+   [
+    "Dere kenarinda sivrisinekten oturulmuyor, ilaclama yapilsin.",
+    [
+     "hasere"
+    ],
+    [
+     "su_baskin",
+     "su_ariza",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Bodrumda hamam bocegi istilasi var, belediye ilaclama yapar mi.",
+    [
+     "hasere"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "temizlik"
+    ]
+   ],
+   [
+    "Alt katimizdaki is yeri gece 2ye kadar muzik yapiyor.",
+    [
+     "gurultu"
+    ],
+    [
+     "toplu_tasima",
+     "aydinlatma",
+     "temizlik"
+    ]
+   ],
+   [
+    "Ust komsunun tadilati sabah 7de basliyor, rahatsiz oluyoruz.",
+    [
+     "gurultu"
+    ],
+    [
+     "isgal",
+     "su_ariza",
+     "toplu_tasima"
+    ]
+   ],
+   [
+    "Bar sabaha kadar yuksek sesle calisiyor.",
+    [
+     "gurultu"
+    ],
+    [
+     "toplu_tasima",
+     "isgal",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Fabrikadan her aksam siyah duman cikiyor.",
+    [
+     "koku_hava"
+    ],
+    [
+     "moloz",
+     "cop",
+     "isgal"
+    ]
+   ],
+   [
+    "Cop yakildigi icin tum mahalle dumanli, nefes alamiyoruz.",
+    [
+     "koku_hava"
+    ],
+    [
+     "cop",
+     "temizlik",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Aritma tesisinden agir koku yayiliyor.",
+    [
+     "koku_hava"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "moloz"
+    ]
+   ],
+   [
+    "Dur levhasi devrilmis, yerde duruyor.",
+    [
+     "trafik_isareti"
+    ],
+    [
+     "moloz",
+     "cop",
+     "isgal"
+    ]
+   ],
+   [
+    "Yaya gecidi cizgileri silinmis, boyanmasi lazim.",
+    [
+     "trafik_isareti"
+    ],
+    [
+     "yol_cukur",
+     "trafik_isareti",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Durakta cati yok, yagmurda islaniyoruz.",
+    [
+     "toplu_tasima"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "su_baskin"
+    ]
+   ],
+   [
+    "Yan arsada izinsiz kat cikiliyor.",
+    [
+     "kacak_yapi"
+    ],
+    [
+     "trafik_isareti",
+     "yol_cukur",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Eski metruk bina cokmek uzere, cocuklar icinde oynuyor.",
+    [
+     "kacak_yapi"
+    ],
+    [
+     "moloz",
+     "kacak_yapi",
+     "cop"
+    ]
+   ],
+   [
+    "Manav terazide hile yapiyor, etiket fiyatinin ustunde istiyor.",
+    [
+     "isyeri_denetim"
+    ],
+    [
+     "isgal",
+     "isyeri_denetim",
+     "moloz"
+    ]
+   ],
+   [
+    "Yollara tuz atilmamis, buz tutmus kayiyoruz.",
+    [
+     "kar"
+    ],
+    [
+     "yol_cukur",
+     "kanalizasyon",
+     "su_baskin"
+    ]
+   ],
+   [
+    "Kar yagdi sokak kapali, kar kuregi gelmedi.",
+    [
+     "kar"
+    ],
+    [
+     "temizlik",
+     "otopark_isgal",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Buzlanan kaldirimda bir komsu dustu, tuz dokulmeli.",
+    [
+     "kar"
+    ],
+    [
+     "kanalizasyon",
+     "cop",
+     "su_ariza"
+    ]
+   ],
+   [
+    "Gece parkta gurup toplanip kavga ediyor, zabita gelsin.",
+    [
+     "dilencilik_guvenlik"
+    ],
+    [
+     "otopark_isgal",
+     "park_bakim",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Mahallede surekli hirsizlik oluyor, devriye istiyoruz.",
+    [
+     "dilencilik_guvenlik"
+    ],
+    [
+     "kanalizasyon",
+     "cop",
+     "temizlik"
+    ]
+   ],
+   [
+    "Agac koku kaldirimi kaldirmis, yurumek mumkun degil.",
+    [
+     "kaldirim"
+    ],
+    [
+     "agac",
+     "kanalizasyon",
+     "cop"
+    ]
+   ],
+   [
+    "Tadilat artigi cuvallar sokakta haftalardir duruyor.",
+    [
+     "moloz"
+    ],
+    [
+     "isgal",
+     "temizlik",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Dere gibi pis su akiyor, kanal patlamis galiba.",
+    [
+     "kanalizasyon"
+    ],
+    [
+     "su_baskin",
+     "su_ariza",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Ari kovani apartmana yerlesmis, ari var.",
+    [
+     "hayvan"
+    ],
+    [
+     "kacak_yapi",
+     "cop",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Dugun salonu sabaha kadar davul zurna calıyor.",
+    [
+     "gurultu"
+    ],
+    [
+     "isgal",
+     "gurultu",
+     "kacak_yapi"
+    ]
+   ],
+   [
+    "Soba yakan komsulardan zehirli duman gelip evi dolduruyor.",
+    [
+     "koku_hava"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "su_baskin"
+    ]
+   ],
+   [
+    "Okul onunde hiz kesici ve levha yok, cok hizli geciyorlar.",
+    [
+     "trafik_isareti"
+    ],
+    [
+     "dilencilik_guvenlik",
+     "toplu_tasima",
+     "park_bakim"
+    ]
+   ],
+   [
+    "Catida kaçak kat yapiliyor, gece sabaha kadar calisiyorlar.",
+    [
+     "kacak_yapi"
+    ],
+    [
+     "isgal",
+     "cop",
+     "dilencilik_guvenlik"
+    ]
+   ],
+   [
+    "Kömür ve gida yardimi icin basvuru yapmak istiyorum.",
+    [
+     "sosyal_yardim"
+    ],
+    [
+     "cop",
+     "sosyal_yardim",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Otobus duragi onundeki kar yigini yolu daraltiyor.",
+    [
+     "kar"
+    ],
+    [
+     "toplu_tasima",
+     "yol_cukur",
+     "kaldirim"
+    ]
+   ],
+   [
+    "Cami onundeki cop ve yaprak kalabaligi temizlenmedi.",
+    [
+     "temizlik"
+    ],
+    [
+     "cop",
+     "kanalizasyon",
+     "mezarlik_hizmet"
+    ]
+   ],
+   [
+    "Terk edilmis evde fare ve yilan goruldu.",
+    [
+     "hasere"
+    ],
+    [
+     "kacak_yapi",
+     "cop",
+     "kanalizasyon"
+    ]
+   ],
+   [
+    "Parktaki aydinlatma direginin kabloları ortada, akim riski var.",
+    [
+     "aydinlatma"
+    ],
+    [
+     "park_bakim",
+     "otopark_isgal",
+     "aydinlatma"
+    ]
+   ],
+   [
+    "Deniz kenarinda plajda cop yigilmis.",
+    [
+     "temizlik"
+    ],
+    [
+     "su_baskin",
+     "kanalizasyon",
+     "cop"
+    ]
+   ],
+   [
+    "Yola uzanan dal tir ve otobusleri engelliyor.",
+    [
+     "agac"
+    ],
+    [
+     "yol_cukur",
+     "toplu_tasima",
+     "otopark_isgal"
+    ]
+   ]
+  ],
+  "cift": [
+   [
+    "Evimin onunde buyuk bir cukur var.",
+    "Asfaltta cukur olusmus, arac gecerken sallaniyor.",
+    true
+   ],
+   [
+    "Rogar tikanmis pis su akiyor.",
+    "Kanalizasyon tasti, sokak kokuyor.",
+    true
+   ],
+   [
+    "Suyumuz kesik, sabahtan beri yok.",
+    "Mahallede su gelmiyor, ne zaman gelecek?",
+    true
+   ],
+   [
+    "Kaldirim taslari kirik, dustum.",
+    "Yaya kaldirimi bozuk, yasli komsu takildi.",
+    true
+   ],
+   [
+    "Agac devrilmis yolu kapatmis.",
+    "Firtinada buyuk dal yola yikildi, gecilmiyor.",
+    true
+   ],
+   [
+    "Yagmurda mazgal tikali, sokak golet.",
+    "Su baskini yasaniyor, yagmur suyu gitmiyor.",
+    true
+   ],
+   [
+    "Kavsakta isik calismiyor.",
+    "Trafik lambasi sondu, araclar birbirine giriyor.",
+    true
+   ],
+   [
+    "Dur levhasi yerde yatiyor.",
+    "Kavsakta dur isareti devrilmis.",
+    true
+   ],
+   [
+    "Kacak kat cikiliyor yan arsada.",
+    "Izinsiz insaat gece gunduz devam ediyor, ruhsat yok.",
+    true
+   ],
+   [
+    "Seyyar saticilar kaldirimi kapatmis.",
+    "Kaldirimda tezgah acilmis yaya gecemiyor.",
+    true
+   ],
+   [
+    "Bar gece sabaha kadar cok ses yapiyor.",
+    "Gece 3 e kadar muzik sesinden uyuyamiyoruz.",
+    true
+   ],
+   [
+    "Fabrika siyah duman cikariyor.",
+    "Cok kotu is yeri dumani var, nefes alamiyoruz.",
+    true
+   ],
+   [
+    "Yollar buz tutmus, kayiyoruz.",
+    "Buzlanma var tuz atilmadi.",
+    true
+   ],
+   [
+    "Durakta cati yok yagmur yiyoruz.",
+    "Otobus duraginda sigınak yok, islaniyoruz.",
+    true
+   ],
+   [
+    "Yaya gecidinin boyasi silinmis.",
+    "Zebra cizgileri gorunmuyor, boyansin.",
+    true
+   ],
+   [
+    "Mahallede fare cok oldu.",
+    "Fare istilasi var, ilaclama lazim.",
+    true
+   ],
+   [
+    "Agac dali kablolara degiyor.",
+    "Elektrik kablosuna degen dal budanmali.",
+    true
+   ],
+   [
+    "Rampa yok, tekerlekli sandalye ile giremiyorum.",
+    "Engelli rampasi bulunmuyor bina onunde.",
+    true
+   ],
+   [
+    "Bakkal bozuk ürün satiyor.",
+    "Markette tarihi gecmis urunler var, denetlensin.",
+    true
+   ],
+   [
+    "Dilenciler kavsakta rahatsiz ediyor.",
+    "Isikta cocuklarla para isteyenler arac camina vuruyor.",
+    true
+   ],
+   [
+    "Alt gecit karanlik.",
+    "Gecitte lamba yok, geceleri korkunc.",
+    true
+   ],
+   [
+    "Kar kuregi gelmedi, yol kapali.",
+    "Kar birikmis arabalar cikmiyor.",
+    true
+   ],
+   [
+    "Rögar kapagi acik tehlikeli.",
+    "Yolda kapaksiz rogar var, biri dusecek.",
+    true
+   ],
+   [
+    "Yagmurda yol nehir oldu mazgallar kapali.",
+    "Sagnak yagista caddede su birikti, tahliye yok.",
+    true
+   ],
+   [
+    "Otobus duraginda cati yok.",
+    "Otobus seferi seyrek.",
+    false
+   ],
+   [
+    "Kar yagdi yol kapali.",
+    "Yollar buz tutmus tuz yok.",
+    false
+   ],
+   [
+    "Evde bakim istiyorum yasli annem.",
+    "Fakirim kira yardimi nasil alinir.",
+    false
+   ],
+   [
+    "Kavsakta isik yanmiyor, kaza olacak.",
+    "Kavsakta yol cukuru var, kaza olacak.",
+    false
+   ],
+   [
+    "Cop kutusu kirik.",
+    "Cop kutusu dolu tasiyor.",
+    false
+   ],
+   [
+    "Garaj onune park edilmis.",
+    "Engelli yerine park edilmis.",
+    false
+   ],
+   [
+    "Yol cukur cizgiler silik.",
+    "Yol ortasi cukur, asfalt dokuntu.",
+    false
+   ],
+   [
+    "Bodrumu su bastı yagmurdan.",
+    "Bodrumda boru patlamis su bastı.",
+    false
+   ],
+   [
+    "Mezarlikta cesme bozuk.",
+    "Mezarlikta cenaze arabasi yok.",
+    false
+   ],
+   [
+    "Park temizlik yapilmamis, cop dolu.",
+    "Parktaki salincak kirik.",
+    false
+   ]
+  ]
+ }
+}

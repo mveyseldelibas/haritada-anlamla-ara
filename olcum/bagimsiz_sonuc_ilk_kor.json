@@ -1,0 +1,57 @@
+{
+ "ayar": {
+  "esik": 0.3,
+  "pay": -0.02,
+  "tablo": 0.442,
+  "komsu": 3,
+  "konu": 0.35,
+  "benzer": 0.61,
+  "benzer_farkli": 0.92
+ },
+ "harfli": {
+  "katman": {
+   "n": 120,
+   "ilk": 85.0,
+   "ilk3": 95.0,
+   "var_denilen": 90.8
+  },
+  "yok": {
+   "n": 60,
+   "ayirilan": 88.3
+  },
+  "konu": {
+   "n": 110,
+   "ilk": 90.0,
+   "ilk3": 98.2
+  },
+  "cift": {
+   "ayni": 40,
+   "yakalanan": 80.0,
+   "farkli": 40,
+   "yanlis_birlestirme": 17.5
+  }
+ },
+ "harfsiz": {
+  "katman": {
+   "n": 120,
+   "ilk": 80.0,
+   "ilk3": 90.0,
+   "var_denilen": 90.0
+  },
+  "yok": {
+   "n": 60,
+   "ayirilan": 85.0
+  },
+  "konu": {
+   "n": 110,
+   "ilk": 83.6,
+   "ilk3": 97.3
+  },
+  "cift": {
+   "ayni": 40,
+   "yakalanan": 55.0,
+   "farkli": 40,
+   "yanlis_birlestirme": 17.5
+  }
+ }
+}

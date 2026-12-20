@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>BİLGE WebGPU eşitlik denemesi</title>
+<pre id="c">yükleniyor…</pre>
+<script type="module">
+import { bilgeYukle } from "./bilge.js";
+const c = document.getElementById("c"), yaz = s => (c.textContent += "\n" + s);
+const KOK = new URL("../yayin/bilge8/", location.href).href;
+window.sonuc = "suruyor";
+try {
+  const tr = await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1");
+  tr.env.allowRemoteModels = false; tr.env.allowLocalModels = true; tr.env.useBrowserCache = false;
+  tr.env.localModelPath = new URL("../yayin/", location.href).href;
+  const tok = await tr.AutoTokenizer.from_pretrained("bilge8");
+  const E = await (await fetch(KOK + "_esitlik.json", { cache: "no-store" })).json();
+  const t0 = performance.now();
+  const kodla = await bilgeYukle(KOK, ({ katman, toplam }) => (c.textContent = `yükleniyor ${katman}/${toplam}`), { onbellek: false });
+  const yuk = performance.now() - t0;
+  let belirtecFark = 0, enKucuk = 1, sure = [];
+  for (const o of E.ornek) {
+    const ids = tok.encode(E.onek[o.tur] + o.metin);
+    if (JSON.stringify(ids) !== JSON.stringify(o.ids)) belirtecFark++;
+    const a = performance.now(); const v = await kodla(o.ids); sure.push(performance.now() - a);
+    let k = 0; for (let j = 0; j < v.length; j++) k += v[j] * o.v[j];
+    enKucuk = Math.min(enKucuk, k); yaz(`${o.metin} | belirteç ${o.ids.length} | kosinüs ${k.toFixed(6)} | ${Math.round(sure.at(-1))} ms`);
+  }
+  sure.shift();
+  window.sonuc = { yukleme_sn: +(yuk / 1000).toFixed(1), ornek: E.ornek.length, belirtec_fark: belirtecFark, en_kucuk_kosinus: +enKucuk.toFixed(6),
+    ort_ms: Math.round(sure.reduce((a, b) => a + b, 0) / sure.length), en_uzun_ms: Math.round(Math.max(...sure)) };
+  yaz(JSON.stringify(window.sonuc));
+} catch (e) { window.sonuc = "hata: " + (e?.message || e); yaz(window.sonuc); }
+</script>

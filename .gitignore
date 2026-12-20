@@ -1,0 +1,9 @@
+# Üretilen dosyalar: betiklerle yeniden kurulur (README'ye bakın)
+__pycache__/
+*.log
+veri/
+yayin/
+ogrenci/metin/
+ogrenci/model/
+web/ogrenci/
+web/veri/

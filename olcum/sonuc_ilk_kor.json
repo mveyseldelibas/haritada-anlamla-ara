@@ -1,0 +1,146 @@
+{
+ "istek": 96,
+ "ilk_sira": 84.4,
+ "ilk_3": 95.8,
+ "var_olan_gecen": 89.6,
+ "olmayan": 40,
+ "olmayan_reddedilen": 52.5,
+ "esik": 0.442,
+ "kacan": [
+  [
+   "çocuğumu yazdıracağım ilkokul",
+   [
+    "Anaokulları ve Kreşler",
+    "Çocuk Oyun Alanları",
+    "Okullar"
+   ],
+   0.45
+  ],
+  [
+   "acil servis nerede",
+   [
+    "İtfaiye İstasyonları",
+    "Eczaneler",
+    "Hastaneler"
+   ],
+   0.48
+  ],
+  [
+   "kaymakamlık",
+   [
+    "Adliyeler",
+    "Polis ve Jandarma Karakolları",
+    "Belediye ve Hükümet Binaları"
+   ],
+   0.48
+  ],
+  [
+   "yeşil alanlar",
+   [
+    "Orman Alanları",
+    "Parklar ve Bahçeler",
+    "Piknik Alanları"
+   ],
+   0.52
+  ],
+  [
+   "yüzme havuzu",
+   [
+    "Göller ve Su Yüzeyleri",
+    "Plajlar",
+    "Su Depoları"
+   ],
+   0.54
+  ],
+  [
+   "kebapçılar",
+   [
+    "Kuaför ve Berberler",
+    "Restoranlar ve Lokantalar",
+    "Kafeler ve Pastaneler"
+   ],
+   0.49
+  ],
+  [
+   "ekmek almak istiyorum",
+   [
+    "Marketler ve Bakkallar",
+    "Fırınlar",
+    "Kafeler ve Pastaneler"
+   ],
+   0.45
+  ],
+  [
+   "sebze meyve tezgahları kurulan yer",
+   [
+    "Marketler ve Bakkallar",
+    "Semt Pazarları",
+    "Tarım Arazileri ve Bahçeler"
+   ],
+   0.45
+  ],
+  [
+   "hayrat",
+   [
+    "Mezarlıklar",
+    "Tarihî Yapılar ve Anıtlar",
+    "Camiler"
+   ],
+   0.4
+  ],
+  [
+   "cam ve kağıt atık kutusu",
+   [
+    "Çöp Kutuları ve Konteynerler",
+    "Geri Dönüşüm Noktaları",
+    "Su Depoları"
+   ],
+   0.6
+  ],
+  [
+   "şehirler arası otobüsler",
+   [
+    "Otobüs Durakları",
+    "Otogarlar ve Terminaller",
+    "Taksi Durakları"
+   ],
+   0.52
+  ],
+  [
+   "gar",
+   [
+    "Çöp Kutuları ve Konteynerler",
+    "Akarsular ve Dereler",
+    "Tüneller"
+   ],
+   0.38
+  ],
+  [
+   "sinyalize kavşaklar",
+   [
+    "Yaya Geçitleri",
+    "Trafik Işıkları",
+    "Yaya Yolları ve Kaldırımlar"
+   ],
+   0.48
+  ],
+  [
+   "yer altından geçen yollar",
+   [
+    "Otoyollar ve Ana Yollar",
+    "Tüneller",
+    "Yaya Yolları ve Kaldırımlar"
+   ],
+   0.48
+  ],
+  [
+   "ilce sinirlari",
+   [
+    "Akarsular ve Dereler",
+    "Yüksek Gerilim Elektrik Hatları",
+    "Demiryolu Hatları"
+   ],
+   0.36
+  ]
+ ]
+}

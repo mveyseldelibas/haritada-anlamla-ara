@@ -1,0 +1,26 @@
+{
+ "katman": 91,
+ "tablo_konu": 270,
+ "esik": 0.442,
+ "eski_istekler": {
+  "n": 96,
+  "ilk": 84.4,
+  "ilk3": 95.8,
+  "gereksiz_tablo": 11.5
+ },
+ "yeni_katman_istekleri": {
+  "n": 22,
+  "ilk": 95.5,
+  "ilk3": 100.0,
+  "gereksiz_tablo": 0.0
+ },
+ "tablo": {
+  "n": 30,
+  "dogru_tablo_gosterilen": 96.7,
+  "tablo_gosterilen": 96.7
+ },
+ "hicbiri": {
+  "n": 30,
+  "emin_degilim_diyen": 33.3
+ }
+}
